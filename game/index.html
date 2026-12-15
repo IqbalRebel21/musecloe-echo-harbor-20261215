@@ -18,10 +18,11 @@ h1{font-size:30px;letter-spacing:2px;color:#ffd166;text-shadow:2px 2px 0 #7a3b06
 canvas{display:block;margin:0 auto;cursor:pointer}
 footer{height:176px;display:flex;gap:14px;padding:8px 18px 10px;align-items:stretch}
 .card{background:rgba(255,244,220,.08);border:2px solid rgba(255,209,102,.45);border-radius:14px;padding:10px 14px}
-#mascotCard{width:128px;text-align:center}
-#foundCard{width:300px}
+#mascotCard{width:112px;text-align:center}
+#foundCard{width:290px}
 #midCard{flex:1}
-#postCard{width:356px}
+#postCard{width:388px}
+#found{white-space:nowrap;font-size:19px}
 .big{font-size:20px;font-weight:bold}
 .small{font-size:14px;color:#f4d8a8}
 .dots span{display:inline-block;width:17px;height:17px;border-radius:50%;border:2px solid #ffd166;margin:6px 2px 2px;background:#3a2a18;text-align:center;font-size:11px;line-height:14px;color:#123}
@@ -30,8 +31,8 @@ footer{height:176px;display:flex;gap:14px;padding:8px 18px 10px;align-items:stre
 .bar i{display:block;height:100%;background:linear-gradient(90deg,#ff9f43,#ffd166)}
 #modePill{display:inline-block;padding:4px 12px;border-radius:20px;font-weight:bold;font-size:13.5px;color:#fff;white-space:nowrap}
 #hintBtn{font:inherit;font-size:18px;white-space:nowrap;font-weight:bold;background:linear-gradient(#ffd166,#f5a623);border:3px solid #7a3b06;border-radius:14px;padding:12px 18px;cursor:pointer;color:#4a2403;width:100%}
-#postGrid{display:grid;grid-template-columns:repeat(17,1fr);gap:2px;margin-top:6px}
-#postGrid i{height:13px;border-radius:3px;background:#33261a;border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-size:11px;line-height:1;font-style:normal;position:relative;overflow:hidden}
+#postGrid{display:grid;grid-template-columns:repeat(17,1fr);gap:2px;margin-top:5px}
+#postGrid i{height:15px;border-radius:4px;background:#33261a;border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-size:12px;line-height:1;font-style:normal;position:relative;overflow:hidden}
 #postGrid i.on{border-color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.55)}
 #postGrid i.off{opacity:.32;filter:grayscale(1)}
 #postGrid i b{position:absolute;right:1px;top:0;font-size:6px;color:rgba(255,255,255,.9)}
@@ -65,19 +66,19 @@ const WORLDS=[
  {name:"Coral Coast",sky:["#7fe3f0","#c9f7e8"],hill:"#2e9e7b",hill2:"#57c98f",ground:"#ffe3a3",accent:"#ff6b4a",sun:"#ffd93b",mascot:"🦀",mname:"Captain Crab"},
  {name:"Violet Hollow",sky:["#3b2a6e","#7b4fa6"],hill:"#2c5e4f",hill2:"#3f8266",ground:"#274d3d",accent:"#ff7ad9",sun:"#ffb3e2",mascot:"🦉",mname:"Professor Owl"},
  {name:"Frostpine Bay",sky:["#a8dcff","#eaf7ff"],hill:"#7fb2d9",hill2:"#a9cfe8",ground:"#ffffff",accent:"#e63946",sun:"#fff3b0",mascot:"🐰",mname:"Snow Hare"},
- {name:"Emerald Canopy",sky:["#8fe388","#e6ffd9"],hill:"#1e7a46",hill2:"#35a35c",ground:"#8a5a2b",accent:"#ffb703",sun:"#ffe45e",mascot:"🦜",mname:"Echo Parrot"},
- {name:"Golden Dunes",sky:["#ffd9a0","#fff3d6"],hill:"#e0a458",hill2:"#f2c078",ground:"#ffe8b8",accent:"#118ab2",sun:"#ff9f1c",mascot:"🦊",mname:"Dune Fox"},
+ {name:"Emerald Canopy",sky:["#37b24d","#d3f9d8"],hill:"#14532d",hill2:"#1e7a46",ground:"#5c3d1e",accent:"#ffd43b",sun:"#fff3bf",mascot:"🦜",mname:"Echo Parrot"},
+ {name:"Golden Dunes",sky:["#fab005","#fff9db"],hill:"#e67700",hill2:"#f08c00",ground:"#ffe8a3",accent:"#1971c2",sun:"#fff3bf",mascot:"🦊",mname:"Dune Fox"},
  {name:"Ruby Volcano",sky:["#5c1a1b","#a63d2a"],hill:"#4a2320",hill2:"#6e3226",ground:"#33201c",accent:"#ffd166",sun:"#ff7847",mascot:"🦎",mname:"Ember Gecko"},
  {name:"Sapphire Reef",sky:["#0b3d91","#1b7fbf"],hill:"#0e5a7a",hill2:"#12809e",ground:"#f4e3b2",accent:"#ffcf56",sun:"#bfefff",mascot:"🐙",mname:"Reef Octopus"},
  {name:"Rosewood Fair",sky:["#ffb3c6","#ffe5ec"],hill:"#c65d7b",hill2:"#e58aa5",ground:"#ffe8d6",accent:"#5a189a",sun:"#fff0a3",mascot:"🦩",mname:"Fair Flamingo"},
  {name:"Midnight Observatory",sky:["#0d1233","#26306e"],hill:"#1d2a52",hill2:"#2c3d73",ground:"#141c3d",accent:"#ffd166",sun:"#f4f1de",mascot:"🦇",mname:"Comet Bat"},
  {name:"Amber Autumn",sky:["#ffb703","#ffe8b8"],hill:"#b3541e",hill2:"#d97b36",ground:"#7a3b12",accent:"#2a9d8f",sun:"#fff3b0",mascot:"🦌",mname:"Amber Deer"},
- {name:"Jade Bamboo",sky:["#b8f1cc","#eafff1"],hill:"#2d8a5f",hill2:"#4cb581",ground:"#5c8a3a",accent:"#ef476f",sun:"#ffe45e",mascot:"🐼",mname:"Bamboo Panda"},
- {name:"Pearl Lagoon",sky:["#caf0f8","#ffffff"],hill:"#48cae4",hill2:"#90e0ef",ground:"#fdf0d5",accent:"#f15bb5",sun:"#ffd93b",mascot:"🦢",mname:"Pearl Swan"},
- {name:"Copper Canyon",sky:["#f4a261","#ffe5d9"],hill:"#9d4e2e",hill2:"#c46a3d",ground:"#e9c46a",accent:"#264653",sun:"#ffe45e",mascot:"🦅",mname:"Canyon Eagle"},
+ {name:"Jade Bamboo",sky:["#0ca678","#c3fae8"],hill:"#087f5b",hill2:"#12b886",ground:"#2b8a3e",accent:"#ff8787",sun:"#e6fcf5",mascot:"🐼",mname:"Bamboo Panda"},
+ {name:"Pearl Lagoon",sky:["#e7f5ff","#ffffff"],hill:"#74c0fc",hill2:"#a5d8ff",ground:"#fff4e6",accent:"#e64980",sun:"#ffe066",mascot:"🦢",mname:"Pearl Swan"},
+ {name:"Copper Canyon",sky:["#d9480f","#ffe8cc"],hill:"#7a2e0e",hill2:"#a61e00",ground:"#e8b04b",accent:"#0b7285",sun:"#ffe066",mascot:"🦅",mname:"Canyon Eagle"},
  {name:"Mint Aurora",sky:["#123332","#1f6f5b"],hill:"#17453f",hill2:"#22665a",ground:"#e8fff5",accent:"#ff70a6",sun:"#baffc9",mascot:"🐧",mname:"Aurora Penguin"},
- {name:"Turquoise Oasis",sky:["#2ec4b6","#d8fff3"],hill:"#1a936f",hill2:"#3fbf8f",ground:"#ffe8b8",accent:"#ef476f",sun:"#fff3b0",mascot:"🐪",mname:"Oasis Camel"},
- {name:"Scarlet Carnival",sky:["#ff8fab","#ffe5ec"],hill:"#9d2c54",hill2:"#c44a74",ground:"#5c2438",accent:"#ffd166",sun:"#ffe45e",mascot:"🎠",mname:"Carnival Mare"},
+ {name:"Turquoise Oasis",sky:["#15aabf","#e3fafc"],hill:"#0b7285",hill2:"#1098ad",ground:"#ffe8cc",accent:"#e8590c",sun:"#fff9db",mascot:"🐪",mname:"Oasis Camel"},
+ {name:"Scarlet Carnival",sky:["#c2255c","#ffe3e3"],hill:"#862e9c",hill2:"#a61e4d",ground:"#3d0c2e",accent:"#ffd43b",sun:"#ffe066",mascot:"🎠",mname:"Carnival Mare"},
  {name:"Indigo Glacier",sky:["#4361ee","#b8c6ff"],hill:"#3a4a8a",hill2:"#5a6fb8",ground:"#eaf2ff",accent:"#ff70a6",sun:"#f4f1de",mascot:"🦭",mname:"Glacier Seal"}];
 const SCENES_PER_WORLD=13;
 const FAMILIES=["cottage","lighthouse","pine","roundtree","mushroom","flower","star","moon","cloud","balloon","sailboat","signpost","lamppost","boulder","crystal","tent","windmill","kite","anchor","shell","cactus","palm","igloo","pagoda","castle","bridge","fountain","beehive","birdhouse","teapot","key","gem","crown","rocket","telescope","lantern","umbrella","snowman","pumpkin","acorn","feather","compass","train","ferris","submarine","airship","waterfall","volcano","pyramid","carousel","snowglobe","guitar"];
@@ -126,7 +127,7 @@ function buildScene(sceneIdx,preset){
  const world=WORLDS[wi];
  const mode=preset&&preset.mode?MODES.find(m=>m.id===preset.mode):MODES[sceneIdx%MODES.length];
  const rnd=mulberry32(1000+sceneIdx*7919);
- const cols=8,rows=4,objs=[];
+ const cols=7,rows=4,objs=[];
  // Only truly airborne families may sit in the sky row; everything else
  // stands on a hill/ground pedestal so nothing floats without footing.
  const FLYING=["star","moon","cloud","balloon","kite","feather","rocket","airship"];
@@ -140,12 +141,12 @@ function buildScene(sceneIdx,preset){
    // horizon per column and depth (far rows smaller and paler, near
    // rows larger) break any grid feel. One hero object near the centre
    // of the middle rows keeps the panel middle alive.
-   const depth=[.7,.88,1.04,1.16][r];
-   const hero=(r===2&&(c===3||c===4));
+   const depth=[.78,.96,1.13,1.26][r];
+   const hero=(r===2&&c===3);
    objs.push({fam,col:c,row:r,flying,
-     x:Math.min(.92,Math.max(.08,.085+(c/(cols-1))*.83+(rnd()-.5)*.095)),
-     y:[.20,.44,.66,.835][r]+Math.sin(c*1.7+sceneIdx)*.018+(rnd()-.5)*[.07,.075,.06,.04][r],
-     s:depth*(0.8+rnd()*.42)*(hero?1.38:1),
+     x:Math.min(.91,Math.max(.09,.095+(c/(cols-1))*.81+(rnd()-.5)*.08)),
+     y:[.20,.44,.66,.835][r]+Math.sin(c*1.7+sceneIdx)*.018+(rnd()-.5)*[.06,.065,.05,.035][r],
+     s:depth*(0.86+rnd()*.36)*(hero?1.42:1),
      alpha:[.86,.93,1,1][r],
      color:PALETTE[Math.floor(rnd()*PALETTE.length)],
      color2:PALETTE[Math.floor(rnd()*PALETTE.length)],
@@ -380,12 +381,12 @@ function drawBackground(px,world,rnd){
  ctx.fillStyle=halo;ctx.beginPath();ctx.arc(sx,sy,95,0,7);ctx.fill();
  ctx.fillStyle=world.sun;ctx.beginPath();ctx.arc(sx,sy,25,0,7);ctx.fill();outline(3);
  ctx.fillStyle="rgba(255,255,255,.92)";
- for(let i=0;i<9;i++){const cx=px+40+rnd()*(PANEL_W-80),cy=PANEL_Y+26+rnd()*95,r=15+rnd()*17;
+ for(let i=0;i<7;i++){const cx=px+40+rnd()*(PANEL_W-80),cy=PANEL_Y+26+rnd()*95,r=17+rnd()*18;
    ctx.beginPath();ctx.arc(cx,cy,r,0,7);ctx.arc(cx+r*.9,cy+4,r*.75,0,7);ctx.arc(cx-r*.9,cy+5,r*.7,0,7);ctx.fill();}
  ctx.strokeStyle="rgba(40,30,60,.75)";ctx.lineWidth=2.4;
  for(let i=0;i<7;i++){const bx=px+30+rnd()*(PANEL_W-60),by=PANEL_Y+24+rnd()*110;
    ctx.beginPath();ctx.arc(bx-7,by,7,Math.PI*1.1,Math.PI*1.9);ctx.arc(bx+7,by,7,Math.PI*1.1,Math.PI*1.9);ctx.stroke();}
- for(let i=0;i<40;i++){ctx.fillStyle=rnd()<.5?"rgba(255,255,255,.85)":world.accent;
+ for(let i=0;i<24;i++){ctx.fillStyle=rnd()<.5?"rgba(255,255,255,.85)":world.accent;
    ctx.beginPath();ctx.arc(px+rnd()*PANEL_W,PANEL_Y+rnd()*PANEL_H*.55,1.6+rnd()*2.2,0,7);ctx.fill();}
  ctx.fillStyle=world.hill;ctx.globalAlpha=.55;ctx.beginPath();ctx.moveTo(px,PANEL_Y+PANEL_H*.63);
  for(let i=0;i<=6;i++){ctx.lineTo(px+PANEL_W*i/6,PANEL_Y+PANEL_H*(i%2?.34:.52));}
@@ -410,12 +411,12 @@ function drawBackground(px,world,rnd){
  ctx.ellipse(px+PANEL_W*.76,PANEL_Y+PANEL_H*.90,PANEL_W*.16,26,0,0,7);ctx.fill();
  ctx.strokeStyle="rgba(255,255,255,.8)";ctx.lineWidth=2.5;
  ctx.beginPath();ctx.ellipse(px+PANEL_W*.76,PANEL_Y+PANEL_H*.90,PANEL_W*.11,16,0,Math.PI*.15,Math.PI*.85);ctx.stroke();
- for(let i=0;i<130;i++){const gx=px+rnd()*PANEL_W,gy=PANEL_Y+PANEL_H*.66+rnd()*PANEL_H*.33;
+ for(let i=0;i<64;i++){const gx=px+rnd()*PANEL_W,gy=PANEL_Y+PANEL_H*.66+rnd()*PANEL_H*.33;
    ctx.fillStyle=PALETTE[Math.floor(rnd()*PALETTE.length)];ctx.globalAlpha=.8;
    ctx.beginPath();ctx.arc(gx,gy,2+rnd()*3,0,7);ctx.fill();ctx.globalAlpha=1;}
  // curved grass blades, never stiff broom lines
  ctx.strokeStyle="rgba(20,90,40,.65)";ctx.lineWidth=2.4;ctx.lineCap="round";
- for(let i=0;i<70;i++){const gx=px+rnd()*PANEL_W,gy=PANEL_Y+PANEL_H*.7+rnd()*PANEL_H*.28;
+ for(let i=0;i<38;i++){const gx=px+rnd()*PANEL_W,gy=PANEL_Y+PANEL_H*.7+rnd()*PANEL_H*.28;
    ctx.beginPath();ctx.moveTo(gx,gy);ctx.quadraticCurveTo(gx-5,gy-7,gx-8,gy-12);
    ctx.moveTo(gx,gy);ctx.quadraticCurveTo(gx+4,gy-8,gx+9,gy-13);ctx.stroke();}
  ctx.lineCap="butt";
