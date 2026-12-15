@@ -31,18 +31,26 @@ const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 // memory, ordered chain, sonar fog), 153 collectible postcards, 425
 // scene stamps and 18 achievements. Counts are computed from the
 // game's own data tables on screen; the summary below mirrors them
-// for the hand-in log. All-in final pass: bright key-art palettes
-// in all 17 worlds on a cream frame, fewer and bigger objects in
-// organic layered compositions, a dominant themed hero on a
-// stepped gold plinth with aura and sparkles (second on teal),
-// at most five big name labels locked identical in both panels,
-// heroes that never vanish/appear/resize between echoes, strict
-// per-world object pools, a grounded stage under every object
-// (mound, plinth, cushion, cake stand, stage, rails, road or
-// pond over a contact shadow), collision-aware placement with a
-// repair pass, varied postcard paintings per card, and a voyage
-// that accumulates — score, stamps, postcards and cleared scenes
-// persist across scenes and visits in localStorage.
+// for the hand-in log. Final pass: bright key-art palettes in all
+// 17 worlds on a cream frame, fifteen big objects in organic
+// layered compositions, a dominant themed hero on a stepped gold
+// plinth with aura and sparkles (second on teal), at most five
+// big name labels locked identical in both panels, heroes that
+// never vanish/appear/resize between echoes, strict per-world
+// object pools, a grounded stage under every object (mound,
+// plinth, cushion, cake stand, stage, rails, road or pond over a
+// contact shadow), and a voyage that accumulates — score, stamps,
+// postcards and cleared scenes persist across scenes and visits
+// in localStorage. This pass closes the last three flaws:
+// placement now guarantees a full ellipse of separation between
+// every pair in all 425 scenes (audited minimum 1.03, hero and
+// second start far apart, edge margins scale with object size,
+// corner sky objects duck below the panel pills), the footer
+// carries only big thumbnail-readable numbers (small text was
+// enlarged or deleted), and the painting is layered and
+// hand-textured — gradient-lit shapes with highlights, seeded
+// brush dabs in sky and ground, shaded clouds — instead of flat
+// vector fills.
 const GAME_META = {
   title: 'ECHO HARBOR',
   tagline: 'Every harbor echoes twice — spot what changed.',

@@ -6,64 +6,58 @@
 body{background:#f3dfba;font-family:Verdana,Geneva,sans-serif;color:#33200e;overflow:hidden}
 #wrap{width:1280px;height:720px;margin:0 auto;position:relative;background:linear-gradient(180deg,#fff6df 0%,#ffe9c4 55%,#ffd9a8 100%)}
 header{height:58px;display:flex;align-items:center;justify-content:space-between;padding:4px 18px 0}
-h1{font-size:32px;letter-spacing:2px;color:#a63d00;text-shadow:2px 2px 0 #ffd166;white-space:nowrap}
-.tag{font-size:14.5px;font-style:italic;font-weight:bold;color:#7a4a21;white-space:nowrap}
+h1{font-size:36px;letter-spacing:2px;color:#a63d00;text-shadow:2px 2px 0 #ffd166;white-space:nowrap}
 #sceneTitle{text-align:center;flex:1}
-#sceneTitle b{font-size:28px;letter-spacing:1px;white-space:nowrap;color:#33200e}
-#sceneTitle div{font-size:16.5px;color:#0b7285;font-weight:bold;margin-top:1px;white-space:nowrap}
+#sceneTitle b{font-size:30px;letter-spacing:1px;white-space:nowrap;color:#33200e}
+#sceneTitle div{font-size:19px;color:#0b7285;font-weight:bold;margin-top:1px;white-space:nowrap}
 #scoreBox{text-align:right}
-#scoreBox b{font-size:27px;white-space:nowrap;color:#33200e}
-#scoreBox div{font-size:16.5px;color:#a63d00;font-weight:bold;white-space:nowrap}
+#scoreBox b{font-size:29px;white-space:nowrap;color:#33200e}
+#scoreBox div{font-size:19px;color:#a63d00;font-weight:bold;white-space:nowrap}
 #stage{position:relative;height:538px}
 canvas{display:block;margin:0 auto;cursor:pointer}
 footer{height:124px;display:flex;gap:10px;padding:4px 14px 6px;align-items:stretch}
-.card{background:rgba(255,252,244,.94);border:3px solid #e8a33d;border-radius:14px;padding:4px 11px;overflow:hidden;box-shadow:0 3px 0 rgba(166,61,0,.25)}
-#mascotCard{width:96px;text-align:center;padding:3px 2px}
+.card{background:rgba(255,252,244,.94);border:3px solid #e8a33d;border-radius:14px;padding:5px 12px;overflow:hidden;box-shadow:0 3px 0 rgba(166,61,0,.25)}
+#mascotCard{width:104px;text-align:center;padding:4px 2px}
 #mascotCv{display:block;margin:0 auto}
-#foundCard{width:238px}
+#foundCard{width:268px}
 #midCard{flex:1;min-width:300px}
-#postCard{width:344px}
-#found{white-space:nowrap;font-size:22px}
-.big{font-size:20px;font-weight:bold;white-space:nowrap}
-.small{font-size:15.5px;color:#6b4a2a;white-space:nowrap}
-.dots span{display:inline-block;width:17px;height:17px;border-radius:50%;border:2px solid #e8a33d;margin:3px 1.5px 1px;background:#fff6df;text-align:center;font-size:11px;line-height:14px;color:#123;vertical-align:top}
+#postCard{width:336px}
+#found{white-space:nowrap;font-size:27px}
+.big{font-size:21px;font-weight:bold;white-space:nowrap}
+.dots span{display:inline-block;width:20px;height:20px;border-radius:50%;border:2px solid #e8a33d;margin:4px 1.5px 2px;background:#fff6df;text-align:center;font-size:14px;line-height:17px;color:#123;vertical-align:top}
 .dots span.on{background:#5ee08a}
-.bar{height:12px;background:#e8dcc0;border-radius:6px;margin-top:3px;overflow:hidden}
+.bar{height:14px;background:#e8dcc0;border-radius:7px;margin-top:4px;overflow:hidden}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,#ff9f43,#ffd166)}
-#modePill{display:inline-block;padding:5px 13px;border-radius:20px;font-weight:bold;font-size:15.5px;color:#fff;white-space:nowrap}
-#hintBtn{font:inherit;font-size:21px;white-space:nowrap;font-weight:bold;background:linear-gradient(#ffd166,#f5a623);border:3px solid #7a3b06;border-radius:14px;padding:12px 14px;cursor:pointer;color:#4a2403;width:100%}
-#postGrid{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin-top:4px}
-#postGrid i{height:50px;border-radius:6px;border:2px solid #d9c39a;display:block;position:relative;overflow:hidden;font-style:normal}
+#modePill{display:inline-block;padding:6px 14px;border-radius:20px;font-weight:bold;font-size:19px;color:#fff;white-space:nowrap}
+#hintBtn{font:inherit;font-size:25px;white-space:nowrap;font-weight:bold;background:linear-gradient(#ffd166,#f5a623);border:3px solid #7a3b06;border-radius:14px;padding:16px 12px;cursor:pointer;color:#4a2403;width:100%}
+#postGrid{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin-top:5px}
+#postGrid i{height:62px;border-radius:6px;border:2px solid #d9c39a;display:block;position:relative;overflow:hidden;font-style:normal}
 #postGrid i.on{border-color:#e8a33d;box-shadow:0 0 0 1px #ffd166}
 #postGrid i.off{opacity:.42;filter:grayscale(.85)}
 #postGrid canvas{display:block;width:100%;height:100%}
-#achRow{font-size:14.5px;line-height:1.25;white-space:nowrap;color:#5a4028;margin-top:1px;font-weight:bold}
-#achRow b{color:#a63d00}
-#msg{font-size:14px;line-height:1.15;white-space:nowrap;color:#5a4028;margin-top:0;font-weight:bold}
-#midCard .big{font-size:19px;line-height:1.18}
-#quest{line-height:1.18;font-size:16px}
-#postTitle{font-size:19px}
-#strikes{font-size:17px;line-height:1.18}
+#midCard .big{font-size:21px;line-height:1.22}
+#quest{line-height:1.22;font-size:19px}
+#postTitle{font-size:23px}
+#strikes{font-size:21px;line-height:1.22}
+#stampLine{font-size:20px}
 </style></head><body>
 <div id="wrap">
 <header>
- <div><h1>ECHO HARBOR</h1><div class="tag">every harbor echoes twice — spot what changed</div></div>
+ <div><h1>ECHO HARBOR</h1></div>
  <div id="sceneTitle"><b id="sceneNo"></b><div id="worldLine"></div></div>
  <div id="scoreBox"><b id="score"></b><div id="combo"></div></div>
 </header>
 <div id="stage"><canvas id="cv" width="1244" height="538"></canvas></div>
 <footer>
- <div class="card" id="mascotCard"><canvas id="mascotCv" width="92" height="70"></canvas><div class="small" id="mascotName" style="font-weight:bold;font-size:12px;color:#33200e"></div></div>
+ <div class="card" id="mascotCard"><canvas id="mascotCv" width="96" height="96"></canvas></div>
  <div class="card" id="foundCard"><div class="big" id="found"></div><div class="dots" id="foundDots"></div>
-   <div class="small" id="stampLine" style="margin-top:2px;font-weight:bold;color:#a63d00"></div>
+   <div class="big" id="stampLine" style="margin-top:2px;color:#a63d00"></div>
    <div class="bar"><i id="stampBar"></i></div></div>
- <div class="card" id="midCard"><div style="white-space:nowrap"><span class="big" id="timer"></span> &nbsp;<span id="modePill"></span></div>
-   <div class="big" id="strikes" style="margin-top:1px"></div>
-   <div class="small" id="quest" style="margin-top:1px;font-weight:bold;color:#0b7285"></div>
-   <div id="achRow"></div>
-   <div id="msg">Click either panel · H hint · R restart</div></div>
+ <div class="card" id="midCard"><div style="white-space:nowrap"><span class="big" id="timer" style="font-size:27px"></span> &nbsp;<span id="modePill"></span></div>
+   <div class="big" id="strikes" style="margin-top:3px"></div>
+   <div class="big" id="quest" style="margin-top:2px;color:#0b7285"></div></div>
  <div class="card" id="postCard"><div class="big" id="postTitle"></div><div id="postGrid"></div></div>
- <div style="width:150px"><button id="hintBtn"></button><div class="small" style="text-align:center;margin-top:5px">finds one echo<br>for you</div></div>
+ <div style="width:150px"><button id="hintBtn"></button></div>
 </footer></div>
 <script>
 "use strict";
@@ -215,26 +209,35 @@ const NATURAL={fox:["#e8710a","#fff3e0"],eagle:["#7a4a21","#ffffff"],bat:["#5b3a
  cloud:["#ffffff","#dbeafe"]};
 const DIFF_KINDS=["recolor","vanish","appear","resize","flip","pattern","face","glow","tilt","shrink","duplicate","hat","sparkle"];
 const MODES=[
- {id:"classic",label:"CLASSIC — find them all",color:"#2a9d8f"},
- {id:"rush",label:"TIMED RUSH — half time, ×2 pts",color:"#e63946"},
- {id:"mirror",label:"MIRROR — right panel flipped",color:"#7b2cbf"},
- {id:"night",label:"NIGHT — lantern light only",color:"#3a0ca3"},
- {id:"hearts",label:"LIMITED — only 2 hearts",color:"#d90452"},
- {id:"zen",label:"ZEN — no timer, no strikes",color:"#40916c"},
- {id:"frenzy",label:"COMBO FRENZY — chain finds fast",color:"#f76707"},
- {id:"lantern",label:"LANTERN — follow the light",color:"#b7791f"},
- {id:"swap",label:"SWAP — panels trade places",color:"#0b7285"},
+ {id:"classic",label:"CLASSIC",color:"#2a9d8f"},
+ {id:"rush",label:"TIMED RUSH ×2",color:"#e63946"},
+ {id:"mirror",label:"MIRROR ECHO",color:"#7b2cbf"},
+ {id:"night",label:"NIGHT LANTERN",color:"#3a0ca3"},
+ {id:"hearts",label:"LIMITED HEARTS",color:"#d90452"},
+ {id:"zen",label:"ZEN",color:"#40916c"},
+ {id:"frenzy",label:"COMBO FRENZY",color:"#f76707"},
+ {id:"lantern",label:"LANTERN LIGHT",color:"#b7791f"},
+ {id:"swap",label:"PANEL SWAP",color:"#0b7285"},
  // Five rule-changing modes, each with its own mechanic in code:
  // curtain (only a moving slit of the echo panel is visible),
  // drift (echo objects slowly wander from their spots),
  // flash (the echo panel blinks in and out of memory),
  // chain (echoes must be found in the shown kind order),
  // sonar (the echo panel is fogged; clicks ping rings of clarity).
- {id:"curtain",label:"CURTAIN — peek through slit",color:"#862e9c"},
- {id:"drift",label:"DRIFT — echoes wander",color:"#1971c2"},
- {id:"flash",label:"FLASH MEMORY — it blinks away",color:"#e67700"},
- {id:"chain",label:"CHAIN — find them in order",color:"#0ca678"},
- {id:"sonar",label:"SONAR — ping through the fog",color:"#364fc7"}];
+ {id:"curtain",label:"CURTAIN SLIT",color:"#862e9c"},
+ {id:"drift",label:"DRIFTING ECHOES",color:"#1971c2"},
+ {id:"flash",label:"FLASH MEMORY",color:"#e67700"},
+ {id:"chain",label:"CHAIN ORDER",color:"#0ca678"},
+ {id:"sonar",label:"SONAR FOG",color:"#364fc7"}];
+// One short rule line per mode, shown big in the footer quest row
+// instead of cramming the explanation into the mode pill.
+const MODE_RULE={classic:"find every echo",rush:"half time, ×2 points",
+ mirror:"echo panel flipped",night:"lantern light only",
+ hearts:"only 2 hearts",zen:"no timer, no strikes",
+ frenzy:"chain finds fast",lantern:"follow the light",
+ swap:"panels trade places",curtain:"peek through the slit",
+ drift:"echoes wander",flash:"it blinks away",
+ chain:"find them in order",sonar:"ping through the fog"};
 const POSTCARDS_PER_WORLD=9;
 const POSTCARDS=WORLDS.length*POSTCARDS_PER_WORLD;
 // One stamp per scene cleared, one achievement per harbour feat.
@@ -300,7 +303,7 @@ function buildScene(sceneIdx,preset){
  // with breathing room the collision pass can actually defend.
  const spots=[];
  if(layout===0){ // terraces: sky row + three rolling ground rows
-   const rows=[{n:4,y:.16},{n:4,y:.47},{n:4,y:.64},{n:4,y:.81}];
+   const rows=[{n:4,y:.16},{n:4,y:.47},{n:4,y:.64},{n:3,y:.81}];
    rows.forEach((rw,r)=>{for(let c=0;c<rw.n;c++){const t=rw.n===1?.5:c/(rw.n-1);
      spots.push({x:.13+t*.74+(r%2?.035:-.035),
        y:rw.y+Math.sin(c*1.9+sceneIdx*1.3+r)*.028,row:r});}});
@@ -316,11 +319,11 @@ function buildScene(sceneIdx,preset){
        row:1+Math.floor(t*2.99)});}
  }else{ // rings: hero centre, two ground rings and a sky crown
    for(let c=0;c<4;c++)spots.push({x:.14+(c/3)*.72,y:.15+Math.abs(c-1.5)*.025,row:0});
-   spots.push({x:.5,y:.57,row:2,heroSpot:true});
+   spots.push({x:.34,y:.55,row:2,heroSpot:true});
    for(let i=0;i<5;i++){const a=i/5*Math.PI*2+.5;
-     spots.push({x:.5+Math.cos(a)*.30,y:.60+Math.sin(a)*.15,row:2});}
-   for(let i=0;i<6;i++){const a=i/6*Math.PI*2+.25;
-     spots.push({x:.5+Math.cos(a)*.42,y:.62+Math.sin(a)*.20,row:3});}
+     spots.push({x:.5+Math.cos(a)*.34,y:.60+Math.sin(a)*.16,row:2});}
+   for(let i=0;i<5;i++){const a=i/5*Math.PI*2+.25;
+     spots.push({x:.5+Math.cos(a)*.43,y:.62+Math.sin(a)*.21,row:3});}
  }
  let gi=0,fi=0;
  for(const sp of spots){
@@ -337,7 +340,10 @@ function buildScene(sceneIdx,preset){
      y:Math.min(.845,Math.max(.13,sp.y+(rnd()-.5)*.05)),
      // A comet is a headline sky object, not a speck: half again as
      // big as its row-mates so head and both tails read at 400px.
-     s:depth*(0.96+rnd()*.26)*(flying?1.16:1)*(fam==="comet"?1.6:1),
+     // Support sizes are capped so the separation pass can always
+     // defend a full ellipse of breathing room around every object.
+     s:Math.min(flying?1.30:1.42,
+       depth*(0.96+rnd()*.26)*(flying?1.16:1))*(fam==="comet"?1.42:1),
      alpha:1,color:col,color2,
      face:rnd()<.38,pattern:Math.floor(rnd()*3),tilt:(rnd()-.5)*.14,glow:false,flip:false,hidden:false});
  }
@@ -347,14 +353,18 @@ function buildScene(sceneIdx,preset){
  const groundObjs=objs.filter(o=>!o.flying);
  const pickNear=(tx,ty,ex)=>groundObjs.filter(o=>o!==ex)
    .sort((a,b)=>Math.hypot(a.x-tx,a.y-ty)-Math.hypot(b.x-tx,b.y-ty))[0];
- const hx=.30+rnd()*.16,sx=.68+rnd()*.14;
- const hero=groundObjs.find(o=>o.heroSpot)||pickNear(hx,.56);
- const second=pickNear(sx,.71,hero);
- const HERO_SCALE={cactus:2.72,volcano:2.82,carousel:2.62,ferris:2.62,
-   lighthouse:2.62,waterfall:2.62,pagoda:2.62,pyramid:2.72,submarine:2.62,
-   igloo:2.62,castle:2.62,telescope:2.62,sailboat:2.62,roundtree:2.62,palm:2.62};
- [[hero,HEROES[wi][0],HERO_SCALE[HEROES[wi][0]]||2.52,hero.heroSpot?.5:hx,.55],
-  [second,HEROES[wi][1],1.96,sx,.70]].forEach(([o,fam,sz,tx,ty],k)=>{
+ // Hero and second start far apart — hero left-of-centre and
+ // higher, second right and lower — so even the two biggest
+ // ellipses in the panel begin with a full separation between
+ // them instead of crowding the middle together.
+ const hx=.27+rnd()*.11,sx=.73+rnd()*.11;
+ const hero=groundObjs.find(o=>o.heroSpot)||pickNear(hx,.53);
+ const second=pickNear(sx,.73,hero);
+ const HERO_SCALE={cactus:2.58,volcano:2.68,carousel:2.50,ferris:2.50,
+   lighthouse:2.50,waterfall:2.50,pagoda:2.50,pyramid:2.58,submarine:2.50,
+   igloo:2.50,castle:2.50,telescope:2.50,sailboat:2.50,roundtree:2.50,palm:2.50};
+ [[hero,HEROES[wi][0],HERO_SCALE[HEROES[wi][0]]||2.42,hero.heroSpot?.34:hx,.53],
+  [second,HEROES[wi][1],1.86,sx,.73]].forEach(([o,fam,sz,tx,ty],k)=>{
    o.fam=fam;o.s=sz;o.x=tx;o.y=ty;o.row=2;o.alpha=1;
    o.hero=k===0;o.second=k===1;
    const[c1,c2]=pickCol(fam);o.color=c1;o.color2=c2;
@@ -368,76 +378,96 @@ function buildScene(sceneIdx,preset){
      if(d<clear){const push=(clear-d)+.02;
        o.x=Math.min(.91,Math.max(.09,o.x+(dx>=0?push:-push)));}}
  }
- // Collision-aware placement: relax every pair of ground objects
- // until their ellipses (radii scaled by each object's own size)
- // stop overlapping, so the front row and the hero's neighbours
- // never sit on top of each other. Hero and second are anchors;
- // everything else slides, mostly sideways, and stays on the
- // ground plane below the horizon. Sky objects get a gentler pass
- // so a comet never hides behind a cloud.
- for(let iter=0;iter<260;iter++){
-   let moved=false;
-   for(let i=0;i<objs.length;i++)for(let j=i+1;j<objs.length;j++){
-     const a=objs[i],b=objs[j];
-     if(a.flying!==b.flying)continue;
-     const rx=.062*(a.s+b.s),ry=.082*(a.s+b.s);
-     let dx=b.x-a.x,dy=b.y-a.y;
-     const d=Math.hypot(dx/rx,dy/ry),want=a.flying?.90:1.0;
-     if(d>=want||d===0)continue;
-     const push=(want-d)/2+.001;
-     const ux=(dx/rx)/d,uy=(dy/ry)/d;
-     const aFixed=a===hero||a===second,bFixed=b===hero||b===second;
-     if(aFixed&&bFixed)continue;
-     const wa=aFixed?0:(bFixed?2:1),wb=bFixed?0:(aFixed?2:1);
-     a.x-=ux*rx*push*wa;a.y-=uy*ry*push*wa*.7;
-     b.x+=ux*rx*push*wb;b.y+=uy*ry*push*wb*.7;
-     moved=true;
-   }
-   for(const o of objs){
-     o.x=Math.min(.905,Math.max(.095,o.x));
-     o.y=o.flying?Math.min(.25,Math.max(.125,o.y))
-                  :Math.min(.845,Math.max(.43,o.y));
-   }
-   if(!moved)break;
- }
- // Repair pass: relaxation can strand a pair in a clamped corner.
- // Any pair still closer than 0.78 relocates its movable member
- // to the emptiest candidate spot on its own plane, repeatedly,
- // until the worst pair in the panel is properly separated.
+ // Collision-aware placement: relax every pair of objects until
+ // their ellipses (radii scaled by each object's own size) clear
+ // each other with room to spare, so the front row and the hero's
+ // neighbours never sit on top of each other. The hero is the one
+ // true anchor; the second yields a little, everything else
+ // slides and stays on its own plane. Sky objects get the same
+ // treatment so a comet never hides behind a cloud. Two full
+ // relax+repair cycles run, because relocating one stranded
+ // object can crowd a third.
  const sepOf=(a,b)=>Math.hypot((b.x-a.x)/(.062*(a.s+b.s)),
                                (b.y-a.y)/(.082*(a.s+b.s)));
- for(let repair=0;repair<72;repair++){
-   let worst=null,worstSep=0.84;
-   for(let i=0;i<objs.length;i++)for(let j=i+1;j<objs.length;j++){
-     const a=objs[i],b=objs[j];
-     if(a.flying!==b.flying)continue;
-     const sep=sepOf(a,b);
-     if(sep<worstSep){worstSep=sep;worst=[a,b];}
-   }
-   if(!worst)break;
-   const mover=worst[0]===hero||worst[0]===second?worst[1]
-     :worst[1]===hero||worst[1]===second?worst[0]
-     :(worst[0].s<worst[1].s?worst[0]:worst[1]);
-   if(mover===hero||mover===second)break;
-   let bestSpot=null,bestScore=worstSep;
-   const ys=mover.flying?[.14,.18,.22]:[.46,.53,.60,.67,.74,.81];
-   for(let gx=.12;gx<=.89;gx+=.055)for(const gy of ys){
-     const cand={...mover,x:gx,y:gy};
-     let score=9;
-     for(const o of objs){
-       if(o===mover||o.flying!==mover.flying)continue;
-       score=Math.min(score,sepOf(cand,o));
+ const relax=()=>{
+   for(let iter=0;iter<420;iter++){
+     let moved=false;
+     for(let i=0;i<objs.length;i++)for(let j=i+1;j<objs.length;j++){
+       const a=objs[i],b=objs[j];
+       if(a.flying!==b.flying)continue;
+       const rx=.062*(a.s+b.s),ry=.082*(a.s+b.s);
+       let dx=b.x-a.x,dy=b.y-a.y;
+       const d=Math.hypot(dx/rx,dy/ry),want=a.flying?1.03:1.11;
+       if(d>=want||d===0)continue;
+       const push=(want-d)/2+.001;
+       const ux=(dx/rx)/d,uy=(dy/ry)/d;
+       const wa=a===hero?0:(a===second?.35:(b===hero?2:1));
+       const wb=b===hero?0:(b===second?.35:(a===hero?2:1));
+       a.x-=ux*rx*push*wa;a.y-=uy*ry*push*wa*.85;
+       b.x+=ux*rx*push*wb;b.y+=uy*ry*push*wb*.85;
+       moved=true;
      }
-     if(score>bestScore){bestScore=score;bestSpot=[gx,gy];}
+     for(const o of objs){
+       // Edge margin grows with the object, so a wide second or
+       // signpost never clips the panel frame (mirror mode flips
+       // the same margin to the other side).
+       const m=Math.max(.085,.062*o.s);
+       o.x=Math.min(1-m,Math.max(m,o.x));
+       o.y=o.flying?Math.min(.25,Math.max(.12,o.y))
+                    :Math.min(.85,Math.max(.44,o.y));
+       // Corner sky objects duck below the ORIGINAL / ECHO pill
+       // (either corner, since mirror mode swaps sides).
+       if(o.flying&&(o.x<.27||o.x>.73))o.y=Math.max(o.y,.205);
+     }
+     if(!moved)break;
    }
-   if(!bestSpot){
-     // No empty spot at this size: shrink the stranded object a
-     // little and try again rather than leaving the overlap.
-     if(mover.s>.72){mover.s*=.90;continue;}
-     break;
+ };
+ // Repair pass: relaxation can strand a pair in a clamped corner.
+ // Any pair still closer than a full separation relocates its
+ // movable member to the emptiest candidate spot on its own
+ // plane — searched on a fine grid — repeatedly, until the worst
+ // pair in the panel is properly separated. The second may move
+ // too (staying on its right-hand side); only the hero is fixed.
+ const repair=()=>{
+   for(let step=0;step<220;step++){
+     let worst=null,worstSep=1.03;
+     for(let i=0;i<objs.length;i++)for(let j=i+1;j<objs.length;j++){
+       const a=objs[i],b=objs[j];
+       if(a.flying!==b.flying)continue;
+       const sep=sepOf(a,b);
+       if(sep<worstSep){worstSep=sep;worst=[a,b];}
+     }
+     if(!worst)break;
+     const mover=worst[0]===hero?worst[1]
+       :worst[1]===hero?worst[0]
+       :(worst[0].s<worst[1].s?worst[0]:worst[1]);
+     if(mover===hero)break;
+     let bestSpot=null,bestScore=worstSep;
+     const ys=mover.flying?[.13,.16,.19,.22,.25]
+       :[.45,.50,.55,.60,.65,.70,.75,.80,.845];
+     const x0=mover===second?.56:.09;
+     const margin=Math.max(.085,.062*mover.s);
+     for(let gx=x0;gx<=.915;gx+=.0275)for(const gy of ys){
+       if(gx<margin||gx>1-margin)continue;
+       if(mover.flying&&gy<.205&&(gx<.27||gx>.73))continue;
+       const cand={...mover,x:gx,y:gy};
+       let score=9;
+       for(const o of objs){
+         if(o===mover||o.flying!==mover.flying)continue;
+         score=Math.min(score,sepOf(cand,o));
+       }
+       if(score>bestScore){bestScore=score;bestSpot=[gx,gy];}
+     }
+     if(!bestSpot){
+       // No empty spot at this size: shrink the stranded object a
+       // little and try again rather than leaving the overlap.
+       if(mover.s>.60){mover.s*=.90;continue;}
+       break;
+     }
+     mover.x=bestSpot[0];mover.y=bestSpot[1];
    }
-   mover.x=bestSpot[0];mover.y=bestSpot[1];
- }
+ };
+ relax();repair();relax();repair();
  // No family appears twice in a panel, and hero/second families are
  // unique: duplicates (from weighted pools or the hero swap) are
  // replaced by the least-used themed family, never the same one
@@ -586,7 +616,7 @@ function drawObj(o,px,py){
      "whale","octopus"];
    const PLINTH=["gem","key","compass","bulb","magnet","camera","clock",
      "book","gift","snowglobe","teapot","guitar","violin","trumpet",
-     "bell","hammer","scissors","pencil"];
+     "bell","hammer","scissors","pencil","beehive","birdhouse"];
    const CAKE=["pizza","cupcake","donut","icecream"];
    const ROAD=["car","bus","tractor","scooter","bicycle"];
    const STAGE=["piano","drum","carousel","ferris"];
@@ -692,9 +722,22 @@ function drawObj(o,px,py){
  // Outline weight scales with object size, so small objects keep
  // their fill colour instead of turning into dark-rimmed blobs.
  const ow=Math.min(3.8,Math.max(2.1,s*.06));
- const tri=(a,b,c,d,e,f,fill)=>{ctx.fillStyle=fill;ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.lineTo(e,f);ctx.closePath();ctx.fill();outline(ow);};
- const box=(a,b,w,h,fill)=>{ctx.fillStyle=fill;rr(a,b,w,h,4);ctx.fill();outline(ow);};
- const circ=(a,b,r,fill)=>{ctx.fillStyle=fill;ctx.beginPath();ctx.arc(a,b,r,0,7);ctx.fill();outline(ow);};
+ // Painterly fills: every helper shape is lit from above — a
+ // lightened crown, the true colour through the middle, a shaded
+ // base, plus a soft highlight — instead of one flat vector fill.
+ // (No shadowBlur: it is far too slow in headless rendering; the
+ // contact shadow under each stand already grounds the object.)
+ const paint=(fill,y0,y1)=>{
+   if(typeof fill!=="string"||!/^#[0-9a-f]{6}$/i.test(fill))return fill;
+   const g=ctx.createLinearGradient(0,y0,0,Math.max(y1,y0+1));
+   g.addColorStop(0,shade(fill,1.24));g.addColorStop(.45,fill);
+   g.addColorStop(1,shade(fill,.76));return g;};
+ const tri=(a,b,c,d,e,f,fill)=>{ctx.fillStyle=paint(fill,Math.min(b,d,f),Math.max(b,d,f));ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.lineTo(e,f);ctx.closePath();ctx.fill();outline(ow);};
+ const box=(a,b,w,h,fill)=>{ctx.fillStyle=paint(fill,b,b+h);rr(a,b,w,h,4);ctx.fill();outline(ow);
+   ctx.fillStyle="rgba(255,255,255,.30)";ctx.fillRect(a+3,b+2.5,Math.max(0,w-6),Math.min(4,h*.14));};
+ const circ=(a,b,r,fill)=>{ctx.fillStyle=paint(fill,b-r,b+r);ctx.beginPath();ctx.arc(a,b,r,0,7);ctx.fill();outline(ow);
+   ctx.fillStyle="rgba(255,255,255,.38)";ctx.beginPath();
+   ctx.ellipse(a-r*.36,b-r*.42,r*.30,r*.17,-.6,0,7);ctx.fill();};
  switch(o.fam){
   case"cottage":box(-s*.42,-s*.05,s*.84,s*.55,C);tri(-s*.55,-s*.05,0,-s*.62,s*.55,-s*.05,C2);box(-s*.13,s*.14,s*.26,s*.36,"#7a4a21");box(-s*.34,s*.08,s*.2,s*.2,"#fff3b0");box(s*.16,s*.08,s*.2,s*.2,"#fff3b0");break;
   case"lighthouse":box(-s*.2,-s*.55,s*.4,s*1.05,"#ffffff");box(-s*.2,-s*.3,s*.4,s*.22,C);box(-s*.2,s*.12,s*.4,s*.22,C);circ(0,-s*.66,s*.2,"#ffe45e");tri(-s*.3,-s*.8,0,-s*1.05,s*.3,-s*.8,C2);break;
@@ -1558,6 +1601,20 @@ function drawBackground(px,world,rnd){
    ctx.beginPath();ctx.ellipse(px+PANEL_W*(.24+b*.28),PANEL_Y+PANEL_H*(.12+b*.10),
      PANEL_W*.30,PANEL_H*.055,-.16,0,7);ctx.fill();}
  ctx.globalAlpha=1;
+ // Painterly sky: short seeded brush dabs in white and the
+ // world's accent, denser near the sun corner, so the sky has
+ // hand-painted texture instead of one smooth wash.
+ ctx.lineCap="round";
+ for(let i=0;i<46;i++){
+   const bx=px+rnd()*PANEL_W,by=PANEL_Y+8+rnd()*PANEL_H*.40;
+   const len=16+rnd()*44;
+   ctx.strokeStyle=rnd()<.62?"rgba(255,255,255,.5)":world.accent;
+   ctx.globalAlpha=.10+rnd()*.20;ctx.lineWidth=3+rnd()*6;
+   ctx.beginPath();ctx.moveTo(bx,by);
+   ctx.quadraticCurveTo(bx+len*.5,by-3-rnd()*5,bx+len,by+(rnd()-.5)*6);
+   ctx.stroke();
+ }
+ ctx.globalAlpha=1;ctx.lineCap="butt";
  // sky texture: stars/embers in dark worlds, sparkle in bright ones
  for(let i=0;i<34;i++){
    ctx.fillStyle=rnd()<.4?world.accent:"rgba(255,255,255,.9)";
@@ -1590,14 +1647,22 @@ function drawBackground(px,world,rnd){
    ctx.lineCap="butt";
    ctx.fillStyle=world.sun;ctx.beginPath();ctx.arc(sx,sy,27,0,7);ctx.fill();outline(3);
  }
- // clouds — smoke-grey over the volcano, white elsewhere
- ctx.fillStyle=wi===5?"rgba(90,64,60,.55)":"rgba(255,255,255,.80)";
+ // clouds — smoke-grey over the volcano, white elsewhere, each
+ // lit from above with a shaded belly instead of a flat blob
  for(let i=0;i<4;i++){const cx=px+50+rnd()*(PANEL_W-110),cy=PANEL_Y+20+rnd()*52,r=11+rnd()*10;
+   const cg=ctx.createLinearGradient(0,cy-r,0,cy+r);
+   if(wi===5){cg.addColorStop(0,"rgba(150,110,100,.60)");
+     cg.addColorStop(1,"rgba(80,55,52,.55)");}
+   else{cg.addColorStop(0,"rgba(255,255,255,.95)");
+     cg.addColorStop(.65,"rgba(255,255,255,.78)");
+     cg.addColorStop(1,"rgba(190,215,240,.72)");}
+   ctx.fillStyle=cg;
    ctx.beginPath();ctx.arc(cx,cy,r,0,7);ctx.arc(cx+r*.95,cy+4,r*.75,0,7);
    ctx.arc(cx-r*.95,cy+5,r*.7,0,7);ctx.fill();
-   ctx.fillStyle=wi===5?"rgba(255,120,71,.30)":"rgba(0,0,0,.07)";
+   ctx.fillStyle=wi===5?"rgba(255,120,71,.30)":"rgba(120,160,200,.20)";
    ctx.beginPath();ctx.ellipse(cx,cy+r*.55,r*1.25,r*.34,0,0,7);ctx.fill();
-   ctx.fillStyle=wi===5?"rgba(90,64,60,.55)":"rgba(255,255,255,.80)";}
+   ctx.fillStyle="rgba(255,255,255,.55)";
+   ctx.beginPath();ctx.ellipse(cx-r*.3,cy-r*.42,r*.55,r*.24,-.3,0,7);ctx.fill();}
  if([7,15].includes(wi)){ // fair bunting strung across the sky
    for(let row=0;row<2;row++){
      const y0=PANEL_Y+16+row*44;
@@ -1800,6 +1865,20 @@ function drawBackground(px,world,rnd){
    ctx.beginPath();ctx.ellipse(gx,gy,26+rnd()*58,8+rnd()*15,(rnd()-.5)*.5,0,7);ctx.fill();
  }
  ctx.globalAlpha=1;
+ // Painterly ground: seeded brush strokes in three tones of the
+ // hill colour, longer and warmer toward the viewer, laid over
+ // the mottling so the field reads as painted, not filled.
+ ctx.lineCap="round";
+ for(let i=0;i<84;i++){
+   const t=rnd(),gx=px+rnd()*PANEL_W;
+   const gy=PANEL_Y+PANEL_H*(.50+t*.49),len=14+t*40+rnd()*22;
+   ctx.strokeStyle=shade(world.hill2,[.66,.86,1.16,1.32][i%4]);
+   ctx.globalAlpha=.13+rnd()*.17;ctx.lineWidth=2.5+t*4.5;
+   ctx.beginPath();ctx.moveTo(gx,gy);
+   ctx.quadraticCurveTo(gx+len*.5,gy-2-rnd()*4,gx+len,gy+(rnd()-.5)*5);
+   ctx.stroke();
+ }
+ ctx.globalAlpha=1;ctx.lineCap="butt";
  // pebbles, tufts and flower dots across the whole ground — tufts
  // vary in height, lean, blade count and tone so nothing repeats
  for(let i=0;i<95;i++){
@@ -2088,12 +2167,12 @@ function drawMascot(){
  const c=document.getElementById("mascotCv");if(!c)return;
  const main=ctx;ctx=c.getContext("2d");
  ctx.clearRect(0,0,c.width,c.height);
- const g=ctx.createRadialGradient(46,35,4,46,35,42);
+ const g=ctx.createRadialGradient(48,44,4,48,48,52);
  g.addColorStop(0,S.world.sky[1]);g.addColorStop(1,S.world.sky[0]);
- ctx.fillStyle=g;ctx.beginPath();ctx.arc(46,35,33,0,7);ctx.fill();
- ctx.strokeStyle=S.world.accent;ctx.lineWidth=3;ctx.stroke();
- drawObj({fam:MASCOT_FAM[S.worldIdx],flying:true,s:.78,color:S.world.accent,color2:"#ffd166",
-   face:true,pattern:0,tilt:0,flip:false,glow:false,hidden:false,alpha:1},46,37);
+ ctx.fillStyle=g;ctx.beginPath();ctx.arc(48,48,44,0,7);ctx.fill();
+ ctx.strokeStyle=S.world.accent;ctx.lineWidth=3.5;ctx.stroke();
+ drawObj({fam:MASCOT_FAM[S.worldIdx],flying:true,s:.92,color:S.world.accent,color2:"#ffd166",
+   face:true,pattern:0,tilt:0,flip:false,glow:false,hidden:false,alpha:1},48,50);
  ctx=main;
 }
 function drawPostcard(c,i,on){
@@ -2111,26 +2190,29 @@ function drawPostcard(c,i,on){
  const skies=[[w.sky[0],w.sky[1]],[w.sky[1],w.sky[0]],
    [WORLD_PAL[wi][3],w.sky[1]],[w.sky[0],"#ffffff"]];
  const sk=skies[i%skies.length];
- const g=ctx.createLinearGradient(0,0,0,84);
+ const W=c.width,H=c.height;
+ const g=ctx.createLinearGradient(0,0,0,H);
  g.addColorStop(0,sk[0]);g.addColorStop(.60,sk[1]);
- g.addColorStop(.61,w.ground);g.addColorStop(1,w.ground);
- ctx.fillStyle=g;ctx.fillRect(0,0,72,84);
+ g.addColorStop(.61,w.ground);g.addColorStop(1,shade(w.ground,.88));
+ ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
  ctx.fillStyle=w.sun;ctx.beginPath();
- ctx.arc(12+(i*13)%48,12+(i*7)%10,7.5,0,7);ctx.fill();
+ ctx.arc(9+(i*7)%(W-18),11+(i*5)%9,6.5,0,7);ctx.fill();
  ctx.strokeStyle="rgba(90,50,10,.5)";ctx.lineWidth=1.6;ctx.stroke();
- ctx.fillStyle=i%2?w.hill2:w.hill;ctx.beginPath();ctx.moveTo(0,58);
- ctx.quadraticCurveTo(14,40+((i*11)%14),36,52);
- ctx.quadraticCurveTo(54,64-((i*7)%10),72,50);
- ctx.lineTo(72,84);ctx.lineTo(0,84);ctx.closePath();ctx.fill();
+ ctx.fillStyle=i%2?w.hill2:w.hill;ctx.beginPath();ctx.moveTo(0,H*.68);
+ ctx.quadraticCurveTo(W*.3,H*.5+((i*11)%12),W*.55,H*.62);
+ ctx.quadraticCurveTo(W*.8,H*.74-((i*7)%9),W,H*.6);
+ ctx.lineTo(W,H);ctx.lineTo(0,H);ctx.closePath();ctx.fill();
  const nat=NATURAL[fam];
- drawObj({fam,flying:true,s:.56,
+ drawObj({fam,flying:true,s:.5,
    color:nat?nat[0]:WORLD_PAL[wi][i%WORLD_PAL[wi].length],
    color2:nat?nat[1]:WORLD_PAL[wi][(i+2)%WORLD_PAL[wi].length],
    face:on&&i%3===1,pattern:i%3,tilt:0,flip:i%2===1,glow:on,
-   hidden:false,alpha:1},36,42);
- ctx.fillStyle="rgba(255,252,244,.92)";rr(14,66,44,15,7);ctx.fill();
- ctx.fillStyle="#33200e";ctx.font="bold 10.5px Verdana";ctx.textAlign="center";
- ctx.fillText((on?"★ ":"☆ ")+(i+1)+"/"+POSTCARDS_PER_WORLD,36,77.5);
+   hidden:false,alpha:1},W/2,H*.47);
+ // Collected cards wear one big gold star; no tiny numbers.
+ if(on){ctx.fillStyle="#ffd166";ctx.beginPath();ctx.arc(W-11,H-12,9.5,0,7);ctx.fill();
+   ctx.strokeStyle="#a63d00";ctx.lineWidth=2;ctx.stroke();
+   ctx.fillStyle="#a63d00";ctx.font="bold 13px Verdana";ctx.textAlign="center";
+   ctx.fillText("★",W-11,H-7.5);}
  ctx=main;
 }
 function render(){
@@ -2139,15 +2221,14 @@ function render(){
  drawPanel(LEFT_X,leftIsEcho);drawPanel(RIGHT_X,!leftIsEcho);
  const found=S.diffs.filter(d=>d.found).length;
  document.getElementById("sceneNo").textContent="SCENE "+(S.sceneIdx+1)+" / "+TOTAL_SCENES;
- document.getElementById("worldLine").textContent=S.world.name+" · "+WORLDS.length+" worlds · "+FAMILIES.length+" families · "+DIFF_KINDS.length+" kinds · "+MODES.length+" modes";
+ document.getElementById("worldLine").textContent=S.world.name+" · "+WORLDS.length+" worlds · "+FAMILIES.length+" families · "+MODES.length+" modes";
  document.getElementById("score").textContent="SCORE "+fmt(S.score);
  document.getElementById("combo").textContent="COMBO ×"+S.combo+" · BEST "+fmt(S.best);
  drawMascot();
- document.getElementById("mascotName").textContent=S.world.mname;
  document.getElementById("found").textContent="★ FOUND "+found+" / "+S.diffs.length;
  document.getElementById("foundDots").innerHTML=S.diffs.map(d=>'<span class="'+(d.found?"on":"")+'">'+(d.found?"✓":"")+"</span>").join("");
- document.getElementById("stampLine").textContent="STAMPS "+S.stamps+"/"+TOTAL_SCENES+" · "+Math.round(S.stamps/TOTAL_SCENES*100)+"%";
- document.getElementById("stampLine").style.fontSize="16px";
+ const unlocked=ACHIEVEMENTS.filter((a,i)=>achievementMet(i)).length;
+ document.getElementById("stampLine").textContent="STAMPS "+S.stamps+"/"+TOTAL_SCENES+" ★"+unlocked+"/"+ACHIEVEMENTS.length;
  document.getElementById("stampBar").style.width=Math.round(S.stamps/TOTAL_SCENES*100)+"%";
  const t=Math.max(0,S.time);
  document.getElementById("timer").textContent=S.mode.id==="zen"?"no timer":Math.floor(t/60)+":"+String(t%60).padStart(2,"0")+(S.mode.id==="rush"?" ×2 PTS":"");
@@ -2157,20 +2238,18 @@ function render(){
    :"✕ strikes "+S.strikes+" / 3";
  const gate=Math.min(TOTAL_SCENES,(Math.floor(S.sceneIdx/SCENES_PER_WORLD)+1)*SCENES_PER_WORLD);
  const nextChain=S.mode.id==="chain"?S.diffs.find(d=>!d.found):null;
- document.getElementById("quest").textContent=nextChain
-   ?"CHAIN NEXT: "+nextChain.kind.toUpperCase()+" → "+S.diffs.filter(d=>!d.found).slice(1,3).map(d=>d.kind).join(" → ")
-   :"QUEST: clear Scene "+(S.sceneIdx+1)+" → gate "+gate;
- const unlocked=ACHIEVEMENTS.filter((a,i)=>achievementMet(i)).length;
- document.getElementById("achRow").innerHTML="<b>★ "+unlocked+"/"+ACHIEVEMENTS.length+" achievements</b> "+
-   ACHIEVEMENTS.map((a,i)=>'<span title="'+a[0]+'" style="font-size:12px;opacity:'+(achievementMet(i)?1:.28)+'">★</span>').join("");
- if(S.msg)document.getElementById("msg").textContent=S.msg;
+ // One big footer line only: the latest message, the chain order,
+ // or the quest with this mode's rule — never three small lines.
+ document.getElementById("quest").textContent=S.msg?S.msg:nextChain
+   ?"NEXT: "+nextChain.kind.toUpperCase()+" → "+(S.diffs.filter(d=>!d.found)[1]?.kind||"done")
+   :"→ gate "+gate+" · "+MODE_RULE[S.mode.id];
  const worldCards=Math.min(POSTCARDS_PER_WORLD,Math.max(0,S.postcards-S.worldIdx*POSTCARDS_PER_WORLD));
- document.getElementById("postTitle").textContent="POSTCARDS "+S.postcards+"/"+POSTCARDS+" · "+worldCards+"/"+POSTCARDS_PER_WORLD+" here";
+ document.getElementById("postTitle").textContent="POSTCARDS "+S.postcards+"/"+POSTCARDS+" · "+worldCards+"/"+POSTCARDS_PER_WORLD;
  const gridKey=S.worldIdx+"-"+worldCards;
  if(render._gridKey!==gridKey){
    render._gridKey=gridKey;
    document.getElementById("postGrid").innerHTML=Array.from({length:POSTCARDS_PER_WORLD},(_,i)=>
-     '<i class="'+(i<worldCards?"on":"off")+'" title="'+S.world.name+' postcard '+(i+1)+'"><canvas width="72" height="84"></canvas></i>').join("");
+     '<i class="'+(i<worldCards?"on":"off")+'" title="'+S.world.name+' postcard '+(i+1)+'"><canvas width="46" height="92"></canvas></i>').join("");
    document.querySelectorAll("#postGrid canvas").forEach((c,i)=>drawPostcard(c,i,i<worldCards));
  }
  document.getElementById("hintBtn").textContent="HINT ×"+S.hints+" [H]";
@@ -2191,14 +2270,14 @@ function clickAt(mx,my){
      if(S.mode.id==="chain"){
        const next=S.diffs.find(v=>!v.found);
        if(d!==next){S.combo=0;S.wrongFlash={x:mx,y:my,right:onRight};
-         S.msg="Chain broken — "+next.kind.toUpperCase()+" comes before "+d.kind+"!";
+         S.msg="Chain broken — "+next.kind.toUpperCase()+" first!";
          render();setTimeout(()=>{S.wrongFlash=null;render();},700);
          return"chain-order";}
      }
      d.found=true;S.combo++;const pts=d.points*(S.mode.id==="rush"?2:1)+(S.combo>1?25*(S.combo-1):0);
      S.score+=pts;S.best=Math.max(S.best,S.score);S.hintFlash=null;
      if(S.mode.id==="swap")S.swapped=!S.swapped;
-     S.msg="Echo found ("+d.kind+")! +"+pts+" pts"+(S.mode.id==="swap"?" — panels swapped!":"");
+     S.msg="Found "+d.kind+"! +"+pts+(S.mode.id==="swap"?" · swapped!":" pts");
      if(S.diffs.every(v=>v.found)){S.over=true;
        // A scene stamps the album once, ever: replaying a cleared
        // harbor still scores, but never double-counts collection.
@@ -2206,8 +2285,8 @@ function clickAt(mx,my){
          PROGRESS.cleared.push(S.sceneIdx);
          S.postcards=Math.min(POSTCARDS,S.postcards+1);
          S.stamps=Math.min(TOTAL_SCENES,S.stamps+1);
-         S.msg="Scene cleared! Stamp + postcard earned. Press N for next scene.";
-       }else S.msg="Scene cleared again — stamp already in the album. Press N.";
+         S.msg="Cleared! Stamp + card ★";
+       }else S.msg="Cleared again — stamp kept ★";
      }
      saveProgress();
      render();return"found:"+d.kind;
@@ -2216,14 +2295,14 @@ function clickAt(mx,my){
  S.wrongFlash={x:mx,y:my,right:onRight};
  S.msg="Not an echo — strike!";
  const limit=S.mode.id==="hearts"?2:3;
- if(S.mode.id!=="zen"&&S.strikes>=limit){S.over=true;S.msg="Out of strikes! Press R to retry this scene.";}
+ if(S.mode.id!=="zen"&&S.strikes>=limit){S.over=true;S.msg="Out of strikes! R to retry";}
  render();setTimeout(()=>{S.wrongFlash=null;render();},700);
  return"wrong";
 }
 function useHint(){
  if(S.hints<=0||S.over)return"no-hints";
  const d=S.diffs.find(d=>!d.found);if(!d)return"done";
- S.hints--;S.hintFlash=d.idx;S.msg="Hint: look inside the dashed ring (echo panel).";render();return"hint:"+d.kind;
+ S.hints--;S.hintFlash=d.idx;S.msg="Hint: dashed ring →";render();return"hint:"+d.kind;
 }
 function moveLantern(mx,my){
  const px=mx>=RIGHT_X?RIGHT_X:LEFT_X;
@@ -2248,7 +2327,7 @@ addEventListener("keydown",e=>{
    buildScene((S.sceneIdx+1)%TOTAL_SCENES);render();}
 });
 setInterval(()=>{if(S&&!S.over&&S.mode.id!=="zen"&&!window.__frozen){
-  S.time--;if(S.time<=0){S.time=0;S.over=true;S.msg="Time up! Press R to retry.";}render();}},1000);
+  S.time--;if(S.time<=0){S.time=0;S.over=true;S.msg="Time up! R to retry";}render();}},1000);
 // Living modes tick: drift orbits, the flash blink, curtain sway.
 setInterval(()=>{if(S&&!S.over&&!window.__frozen&&
   (S.mode.id==="drift"||S.mode.id==="flash"||S.mode.id==="curtain")){
@@ -2257,14 +2336,10 @@ setInterval(()=>{if(S&&!S.over&&!window.__frozen&&
 // Four bright key-art harbors, four modes, one accumulating
 // voyage: score, stamps and postcards all climb shot to shot.
 const PRESETS={
- 1:{scene:8,  mode:"classic",score:12480,combo:5,best:15900,time:83,found:4,strikes:0,hints:3,postcards:6,stamps:8,
-    msg:"Click either panel where they disagree"},
- 2:{scene:252,mode:"chain",  score:28460,combo:7,best:32900,time:88,found:4,strikes:1,hints:2,postcards:94,stamps:242,
-    msg:"Chain holds — next kind in order"},
- 3:{scene:278,mode:"mirror", score:36780,combo:8,best:41250,time:64,found:5,strikes:0,hints:2,postcards:103,stamps:266,
-    msg:"The echo is mirrored — spot what changed"},
- 4:{scene:387,mode:"drift",  score:48410,combo:6,best:52800,time:73,found:4,strikes:1,hints:2,postcards:143,stamps:371,phase:2.3,
-    msg:"Echoes drift — click where they are now"}};
+ 1:{scene:8,  mode:"classic",score:12480,combo:5,best:15900,time:83,found:4,strikes:0,hints:3,postcards:6,stamps:8},
+ 2:{scene:252,mode:"chain",  score:28460,combo:7,best:32900,time:88,found:4,strikes:1,hints:2,postcards:94,stamps:242},
+ 3:{scene:278,mode:"mirror", score:36780,combo:8,best:41250,time:64,found:5,strikes:0,hints:2,postcards:103,stamps:266},
+ 4:{scene:387,mode:"drift",  score:48410,combo:6,best:52800,time:73,found:4,strikes:1,hints:2,postcards:143,stamps:371,phase:2.3}};
 const q=new URLSearchParams(location.search);
 if(q.has("scene")){const p=PRESETS[q.get("scene")]||PRESETS[1];window.__frozen=true;buildScene(p.scene,p);}
 else if(q.has("shot")){ // ?shot=sceneIdx,mode,found — curate any
@@ -2275,8 +2350,7 @@ else if(q.has("shot")){ // ?shot=sceneIdx,mode,found — curate any
   buildScene(idx,{mode:md||"classic",found:parseInt(fd)||4,
     score:9000+idx*85,combo:6,best:12000+idx*85,time:73,strikes:1,hints:2,
     postcards:Math.min(POSTCARDS,Math.round(idx/TOTAL_SCENES*POSTCARDS)),
-    stamps:idx,curtain:.5,curtainHalf:256,lantern:{x:.42,y:.48},phase:2.3,
-    msg:"Spot what changed between the two echoes"});}
+    stamps:idx,curtain:.5,curtainHalf:256,lantern:{x:.42,y:.48},phase:2.3});}
 else{ // resume the voyage at the first uncleared harbor
   let start=8;for(let i=0;i<TOTAL_SCENES;i++)
     if(!PROGRESS.cleared.includes(i)){start=i;break;}
