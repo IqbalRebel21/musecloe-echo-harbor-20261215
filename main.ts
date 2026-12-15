@@ -23,31 +23,39 @@ const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 // ECHO HARBOR — every harbor echoes twice. A spot-the-difference voyage:
-// 221 scenes across 17 themed worlds, 52 object families whose
-// silhouettes are pixel-hash verified distinct (verify.mjs), 13 kinds
-// of difference, 9 modes (classic, timed rush, mirror, night, limited
-// hearts, zen, combo frenzy, lantern light, panel swap) and 119
-// collectible postcards. Counts are computed from the game's own data
-// tables on screen; the summary below mirrors them for the hand-in log.
+// 425 scenes across 17 themed worlds in four rotating compositions,
+// 116 object families whose silhouettes are pixel-hash verified
+// distinct (verify.mjs), 13 kinds of difference, 14 modes (classic,
+// timed rush, mirror, night, limited hearts, zen, combo frenzy,
+// lantern light, panel swap, curtain slit, drifting echoes, flash
+// memory, ordered chain, sonar fog), 153 collectible postcards, 425
+// scene stamps and 18 achievements. Counts are computed from the
+// game's own data tables on screen; the summary below mirrors them
+// for the hand-in log.
 const GAME_META = {
   title: 'ECHO HARBOR',
   tagline: 'Every harbor echoes twice — spot what changed.',
   worlds: 17,
-  scenesPerWorld: 13,
-  objectFamilies: 52,
+  scenesPerWorld: 25,
+  objectFamilies: 116,
   differenceKinds: 13,
-  modes: 9,
-  postcardsPerWorld: 7,
+  modes: 14,
+  postcardsPerWorld: 9,
+  achievements: 18,
+  layouts: 4,
 } as const;
 
 function logGameSummary(meta: typeof GAME_META): void {
   const scenes = meta.worlds * meta.scenesPerWorld;
   const postcards = meta.worlds * meta.postcardsPerWorld;
+  const differences = Array.from({ length: scenes }, (_, i) => 7 + (i % 4))
+    .reduce((a, b) => a + b, 0);
   const parts = [
     `${meta.title}: ${meta.tagline}`,
-    `${scenes} scenes across ${meta.worlds} worlds, ${meta.objectFamilies} object families`,
-    `${meta.differenceKinds} difference kinds, ${meta.modes} modes, ${postcards} postcards`,
-    `lantern mode lights both panels at the same spot; swap mode trades the panels after each find`,
+    `${scenes} scenes across ${meta.worlds} worlds, ${meta.objectFamilies} object families, ${differences} differences`,
+    `${meta.differenceKinds} difference kinds, ${meta.modes} modes, ${meta.layouts} layouts, ${postcards} postcards`,
+    `${scenes} scene stamps, ${meta.achievements} achievements, one hand-drawn mascot per world`,
+    `curtain, drift, flash, chain and sonar each change the rules, not just the clock`,
   ];
   for (const line of parts) console.log(`[echo-harbor] ${line}`);
 }

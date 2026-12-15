@@ -14,13 +14,13 @@ Each harbor is painted twice, side by side. The second echo hides **7–10 chang
 
 ## Content
 
-- **221 scenes** — 13 per world, each with its own seeded layout, palette and mascot guide
-- **17 worlds** — Coral Coast, Violet Hollow, Frostpine Bay, Emerald Canopy, Golden Dunes, Ruby Volcano, Sapphire Reef, Rosewood Fair, Midnight Observatory, Amber Autumn, Jade Bamboo, Pearl Lagoon, Copper Canyon, Mint Aurora, Turquoise Oasis, Scarlet Carnival, Indigo Glacier
-- **52 object families** — cottages, lighthouses, trains, ferris wheels, submarines, airships, waterfalls, volcanoes, pyramids, carousels, snowglobes, guitars and more; every silhouette is pixel-hash verified distinct (`verify.mjs`), and each world only hosts objects that belong there
+- **425 scenes** — 25 per world, **3,611 differences** in all, four rotating compositions (terraces, amphitheatre arcs, a river S-curve, rings around a centre hero) so no two neighbouring scenes share a skeleton
+- **17 worlds** — Coral Coast, Violet Hollow, Frostpine Bay, Emerald Canopy, Golden Dunes, Ruby Volcano, Sapphire Reef, Rosewood Fair, Midnight Observatory, Amber Autumn, Jade Bamboo, Pearl Lagoon, Copper Canyon, Mint Aurora, Turquoise Oasis, Scarlet Carnival, Indigo Glacier, each with its own hand-drawn mascot (a different silhouette per world, never an emoji)
+- **116 object families** — cottages, lighthouses, trains, ferris wheels, submarines, airships, waterfalls, volcanoes, pyramids, carousels, snowglobes, guitars, crabs, owls, pandas, cupcakes, bicycles, trumpets, rainbows, planets and more; every silhouette is pixel-hash verified distinct (`verify.mjs`), and each world only hosts objects that belong there (snowflakes only over snow, planets only over the observatory)
 - **13 difference kinds** — recolor, vanish, appear, resize, shrink, flip, pattern, face, glow, tilt, duplicate, hat, sparkle
-- **9 modes** — Classic, Timed Rush (half time, ×2 pts), Mirror (right panel flipped), Night, Limited Hearts, Zen, Combo Frenzy, **Lantern** (both panels dark except a warm circle of light that follows your cursor at the same spot in both), **Swap** (the panels trade places after every find)
-- **119 postcards** to collect, 7 per world, each stamped with its world's mascot
-- Score, combo chain, best score, strikes/hearts, hints, lantern-light meter, world gates and quests
+- **14 modes** — Classic, Timed Rush (half time, ×2 pts), Mirror (right panel flipped), Night, Limited Hearts, Zen, Combo Frenzy, **Lantern** (both panels dark except a warm circle of light that follows your cursor at the same spot in both), **Swap** (the panels trade places after every find), **Curtain** (velvet drapes cover the echo panel except a lit slit that follows your cursor), **Drift** (echo objects wander on slow orbits), **Flash Memory** (the echo panel blinks in and out; click from memory), **Chain** (echoes must be found in the shown kind order), **Sonar** (fog covers the echo panel; every click pings a ring of clarity)
+- **153 postcards** to collect, 9 per world, each painted with its world's mascot; **425 scene stamps** and **18 achievements** tracked in the HUD
+- Score, combo chain, best score, strikes/hearts, hints, world gates and quests
 
 Every number on screen is counted from the game's data tables, not typed by hand.
 
@@ -39,7 +39,7 @@ node serve.ts        # http://localhost:8080
 ## Verify
 
 ```
-node verify.mjs      # pixel-hash silhouette check for all 52 families
+node verify.mjs      # pixel-hash silhouette check for all 116 families
 ```
 
 ## Hand-in
