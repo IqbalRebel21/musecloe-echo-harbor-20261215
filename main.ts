@@ -35,7 +35,12 @@ const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 // (no fountain on the volcano or in the canyon, key and crown only
 // where they belong), a comet redrawn with twin tails so it never
 // reads as a plane, a dominant saguaro hero, heroes that never
-// vanish between panels, layered shaded ridges and mottled ground.
+// vanish between panels, and a grounded stage in every panel:
+// high horizon with the ground plane owning the lower half, each
+// object standing on a themed mound, plinth, cushion, cake stand,
+// stage, rails, road or pond over a contact shadow, collision-
+// aware placement, depth shading, seeded varied ridges with
+// faceted peaks and slope pines, and foreground fringe framing.
 const GAME_META = {
   title: 'ECHO HARBOR',
   tagline: 'Every harbor echoes twice — spot what changed.',
