@@ -31,7 +31,11 @@ const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 // memory, ordered chain, sonar fog), 153 collectible postcards, 425
 // scene stamps and 18 achievements. Counts are computed from the
 // game's own data tables on screen; the summary below mirrors them
-// for the hand-in log.
+// for the hand-in log. Visual pass: strict per-world object pools
+// (no fountain on the volcano or in the canyon, key and crown only
+// where they belong), a comet redrawn with twin tails so it never
+// reads as a plane, a dominant saguaro hero, heroes that never
+// vanish between panels, layered shaded ridges and mottled ground.
 const GAME_META = {
   title: 'ECHO HARBOR',
   tagline: 'Every harbor echoes twice — spot what changed.',
