@@ -31,16 +31,18 @@ const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 // memory, ordered chain, sonar fog), 153 collectible postcards, 425
 // scene stamps and 18 achievements. Counts are computed from the
 // game's own data tables on screen; the summary below mirrors them
-// for the hand-in log. Visual pass: strict per-world object pools
-// (no fountain on the volcano or in the canyon, key and crown only
-// where they belong), a comet redrawn with twin tails so it never
-// reads as a plane, a dominant saguaro hero, heroes that never
-// vanish between panels, and a grounded stage in every panel:
-// high horizon with the ground plane owning the lower half, each
-// object standing on a themed mound, plinth, cushion, cake stand,
-// stage, rails, road or pond over a contact shadow, collision-
-// aware placement, depth shading, seeded varied ridges with
-// faceted peaks and slope pines, and foreground fringe framing.
+// for the hand-in log. All-in final pass: bright key-art palettes
+// in all 17 worlds on a cream frame, fewer and bigger objects in
+// organic layered compositions, a dominant themed hero on a
+// stepped gold plinth with aura and sparkles (second on teal),
+// at most five big name labels locked identical in both panels,
+// heroes that never vanish/appear/resize between echoes, strict
+// per-world object pools, a grounded stage under every object
+// (mound, plinth, cushion, cake stand, stage, rails, road or
+// pond over a contact shadow), collision-aware placement with a
+// repair pass, varied postcard paintings per card, and a voyage
+// that accumulates — score, stamps, postcards and cleared scenes
+// persist across scenes and visits in localStorage.
 const GAME_META = {
   title: 'ECHO HARBOR',
   tagline: 'Every harbor echoes twice — spot what changed.',

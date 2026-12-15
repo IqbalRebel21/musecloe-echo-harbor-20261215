@@ -3,45 +3,47 @@
 <title>ECHO HARBOR — every harbor echoes twice</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#1a120b;font-family:Verdana,Geneva,sans-serif;color:#fff;overflow:hidden}
-#wrap{width:1280px;height:720px;margin:0 auto;position:relative;background:radial-gradient(1200px 600px at 50% -10%,#3a2413,#1a120b 70%)}
+body{background:#f3dfba;font-family:Verdana,Geneva,sans-serif;color:#33200e;overflow:hidden}
+#wrap{width:1280px;height:720px;margin:0 auto;position:relative;background:linear-gradient(180deg,#fff6df 0%,#ffe9c4 55%,#ffd9a8 100%)}
 header{height:58px;display:flex;align-items:center;justify-content:space-between;padding:4px 18px 0}
-h1{font-size:29px;letter-spacing:2px;color:#ffd166;text-shadow:2px 2px 0 #7a3b06;white-space:nowrap}
-.tag{font-size:13.5px;font-style:italic;color:#f4d8a8;white-space:nowrap}
+h1{font-size:32px;letter-spacing:2px;color:#a63d00;text-shadow:2px 2px 0 #ffd166;white-space:nowrap}
+.tag{font-size:14.5px;font-style:italic;font-weight:bold;color:#7a4a21;white-space:nowrap}
 #sceneTitle{text-align:center;flex:1}
-#sceneTitle b{font-size:25px;letter-spacing:1px;white-space:nowrap}
-#sceneTitle div{font-size:15px;color:#8be0d4;font-weight:bold;margin-top:1px;white-space:nowrap}
+#sceneTitle b{font-size:28px;letter-spacing:1px;white-space:nowrap;color:#33200e}
+#sceneTitle div{font-size:16.5px;color:#0b7285;font-weight:bold;margin-top:1px;white-space:nowrap}
 #scoreBox{text-align:right}
-#scoreBox b{font-size:23px;white-space:nowrap}
-#scoreBox div{font-size:15px;color:#ffd166;font-weight:bold;white-space:nowrap}
+#scoreBox b{font-size:27px;white-space:nowrap;color:#33200e}
+#scoreBox div{font-size:16.5px;color:#a63d00;font-weight:bold;white-space:nowrap}
 #stage{position:relative;height:538px}
 canvas{display:block;margin:0 auto;cursor:pointer}
-footer{height:124px;display:flex;gap:10px;padding:6px 14px 8px;align-items:stretch}
-.card{background:rgba(255,244,220,.08);border:2px solid rgba(255,209,102,.45);border-radius:13px;padding:6px 11px;overflow:hidden}
-#mascotCard{width:104px;text-align:center;padding:3px 4px}
+footer{height:124px;display:flex;gap:10px;padding:4px 14px 6px;align-items:stretch}
+.card{background:rgba(255,252,244,.94);border:3px solid #e8a33d;border-radius:14px;padding:4px 11px;overflow:hidden;box-shadow:0 3px 0 rgba(166,61,0,.25)}
+#mascotCard{width:96px;text-align:center;padding:3px 2px}
 #mascotCv{display:block;margin:0 auto}
-#foundCard{width:252px}
+#foundCard{width:238px}
 #midCard{flex:1;min-width:300px}
-#postCard{width:372px}
-#found{white-space:nowrap;font-size:19px}
-.big{font-size:19px;font-weight:bold;white-space:nowrap}
-.small{font-size:14px;color:#f4d8a8;white-space:nowrap}
-.dots span{display:inline-block;width:18px;height:18px;border-radius:50%;border:2px solid #ffd166;margin:3px 2px 1px;background:#3a2a18;text-align:center;font-size:11px;line-height:15px;color:#123;vertical-align:top}
+#postCard{width:344px}
+#found{white-space:nowrap;font-size:22px}
+.big{font-size:20px;font-weight:bold;white-space:nowrap}
+.small{font-size:15.5px;color:#6b4a2a;white-space:nowrap}
+.dots span{display:inline-block;width:17px;height:17px;border-radius:50%;border:2px solid #e8a33d;margin:3px 1.5px 1px;background:#fff6df;text-align:center;font-size:11px;line-height:14px;color:#123;vertical-align:top}
 .dots span.on{background:#5ee08a}
-.bar{height:10px;background:#3a2a18;border-radius:6px;margin-top:3px;overflow:hidden}
+.bar{height:12px;background:#e8dcc0;border-radius:6px;margin-top:3px;overflow:hidden}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,#ff9f43,#ffd166)}
-#modePill{display:inline-block;padding:4px 12px;border-radius:20px;font-weight:bold;font-size:14px;color:#fff;white-space:nowrap}
-#hintBtn{font:inherit;font-size:19px;white-space:nowrap;font-weight:bold;background:linear-gradient(#ffd166,#f5a623);border:3px solid #7a3b06;border-radius:14px;padding:10px 14px;cursor:pointer;color:#4a2403;width:100%}
+#modePill{display:inline-block;padding:5px 13px;border-radius:20px;font-weight:bold;font-size:15.5px;color:#fff;white-space:nowrap}
+#hintBtn{font:inherit;font-size:21px;white-space:nowrap;font-weight:bold;background:linear-gradient(#ffd166,#f5a623);border:3px solid #7a3b06;border-radius:14px;padding:12px 14px;cursor:pointer;color:#4a2403;width:100%}
 #postGrid{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin-top:4px}
-#postGrid i{height:50px;border-radius:6px;border:2px solid rgba(255,255,255,.35);display:block;position:relative;overflow:hidden;font-style:normal}
-#postGrid i.on{border-color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
-#postGrid i.off{opacity:.38;filter:grayscale(.9)}
+#postGrid i{height:50px;border-radius:6px;border:2px solid #d9c39a;display:block;position:relative;overflow:hidden;font-style:normal}
+#postGrid i.on{border-color:#e8a33d;box-shadow:0 0 0 1px #ffd166}
+#postGrid i.off{opacity:.42;filter:grayscale(.85)}
 #postGrid canvas{display:block;width:100%;height:100%}
-#achRow{font-size:13.5px;line-height:1.25;white-space:nowrap;color:#ffe9bd;margin-top:1px}
-#achRow b{color:#ffd166}
-#msg{font-size:13px;line-height:1.25;white-space:nowrap;color:#ffe9bd;margin-top:1px}
-#midCard .big{font-size:18px;line-height:1.25}
-#quest{line-height:1.25}
+#achRow{font-size:14.5px;line-height:1.25;white-space:nowrap;color:#5a4028;margin-top:1px;font-weight:bold}
+#achRow b{color:#a63d00}
+#msg{font-size:14px;line-height:1.15;white-space:nowrap;color:#5a4028;margin-top:0;font-weight:bold}
+#midCard .big{font-size:19px;line-height:1.18}
+#quest{line-height:1.18;font-size:16px}
+#postTitle{font-size:19px}
+#strikes{font-size:17px;line-height:1.18}
 </style></head><body>
 <div id="wrap">
 <header>
@@ -51,17 +53,17 @@ footer{height:124px;display:flex;gap:10px;padding:6px 14px 8px;align-items:stret
 </header>
 <div id="stage"><canvas id="cv" width="1244" height="538"></canvas></div>
 <footer>
- <div class="card" id="mascotCard"><canvas id="mascotCv" width="92" height="70"></canvas><div class="small" id="mascotName" style="font-weight:bold;font-size:13.5px"></div></div>
+ <div class="card" id="mascotCard"><canvas id="mascotCv" width="92" height="70"></canvas><div class="small" id="mascotName" style="font-weight:bold;font-size:12px;color:#33200e"></div></div>
  <div class="card" id="foundCard"><div class="big" id="found"></div><div class="dots" id="foundDots"></div>
-   <div class="small" id="stampLine" style="margin-top:2px;font-weight:bold;color:#ffd166"></div>
+   <div class="small" id="stampLine" style="margin-top:2px;font-weight:bold;color:#a63d00"></div>
    <div class="bar"><i id="stampBar"></i></div></div>
  <div class="card" id="midCard"><div style="white-space:nowrap"><span class="big" id="timer"></span> &nbsp;<span id="modePill"></span></div>
-   <div class="big" id="strikes" style="margin-top:1px;font-size:16.5px"></div>
-   <div class="small" id="quest" style="margin-top:1px;font-weight:bold;font-size:14px"></div>
+   <div class="big" id="strikes" style="margin-top:1px"></div>
+   <div class="small" id="quest" style="margin-top:1px;font-weight:bold;color:#0b7285"></div>
    <div id="achRow"></div>
    <div id="msg">Click either panel · H hint · R restart</div></div>
- <div class="card" id="postCard"><div class="big" id="postTitle" style="font-size:18px"></div><div id="postGrid"></div></div>
- <div style="width:168px"><button id="hintBtn"></button><div class="small" style="text-align:center;margin-top:5px">finds one echo<br>for you</div></div>
+ <div class="card" id="postCard"><div class="big" id="postTitle"></div><div id="postGrid"></div></div>
+ <div style="width:150px"><button id="hintBtn"></button><div class="small" style="text-align:center;margin-top:5px">finds one echo<br>for you</div></div>
 </footer></div>
 <script>
 "use strict";
@@ -87,6 +89,29 @@ const WORLDS=[
  {name:"Turquoise Oasis",sky:["#15aabf","#e3fafc"],hill:"#0b7285",hill2:"#1098ad",ground:"#ffe8cc",accent:"#e8590c",sun:"#fff9db",mascot:"🐪",mname:"Oasis Camel"},
  {name:"Scarlet Carnival",sky:["#c2255c","#ffe3e3"],hill:"#862e9c",hill2:"#a61e4d",ground:"#52153e",accent:"#ffd43b",sun:"#ffe066",mascot:"🎠",mname:"Carnival Mare"},
  {name:"Indigo Glacier",sky:["#4361ee","#b8c6ff"],hill:"#3a4a8a",hill2:"#5a6fb8",ground:"#eaf2ff",accent:"#ff70a6",sun:"#f4f1de",mascot:"🦭",mname:"Glacier Seal"}];
+// Bright key-art palettes: every world is a light, saturated
+// postcard — dawn over the observatory, noon at the carnival —
+// so no panel is ever a dark frame and the four screenshots read
+// as four different bright worlds even at 400px wide.
+const BRIGHT=[
+ {sky:["#5fd4e8","#d8fbec"],hill:"#2fae7d",hill2:"#63d69a",ground:"#ffedb5"},
+ {sky:["#b79ced","#efe6ff"],hill:"#5e8c61",hill2:"#8fc97f",ground:"#e2f7d9"},
+ {sky:["#8fd0ff","#eef9ff"],hill:"#7fb2d9",hill2:"#b5dcf2",ground:"#ffffff"},
+ {sky:["#7fd8a4","#eaffea"],hill:"#2f9e5f",hill2:"#74c69d",ground:"#f2f7c9"},
+ {sky:["#ffc93b","#fff9db"],hill:"#f08c00",hill2:"#ffb84d",ground:"#ffedb5"},
+ {sky:["#ff9e7d","#ffe5d9"],hill:"#bc6c25",hill2:"#e0a458",ground:"#faedcd"},
+ {sky:["#4fc3e8","#d8f7ff"],hill:"#219ebc",hill2:"#6fd3e7",ground:"#fff3b0"},
+ {sky:["#ffb3c6","#fff0f3"],hill:"#d97b9b",hill2:"#f2a7bb",ground:"#fff3e0"},
+ {sky:["#8ecae6","#eaf6ff"],hill:"#6a7fbf",hill2:"#9db2e8",ground:"#e8ecff"},
+ {sky:["#ffbe6b","#fff3e0"],hill:"#e07a3f",hill2:"#f2a65a",ground:"#ffe8c9"},
+ {sky:["#8fe3b8","#eafff1"],hill:"#2f9e6e",hill2:"#74c69d",ground:"#d9ed92"},
+ {sky:["#a5d8ff","#ffffff"],hill:"#74c0fc",hill2:"#b5dcff",ground:"#ffe8c9"},
+ {sky:["#ffb38a","#fff1e6"],hill:"#cb6d3f",hill2:"#e5986b",ground:"#ffe5b4"},
+ {sky:["#8fe8d8","#eafff7"],hill:"#3fae9e",hill2:"#7fd1c0",ground:"#ffffff"},
+ {sky:["#4fd8e8","#e3fafc"],hill:"#1098ad",hill2:"#4fc3d9",ground:"#ffedb5"},
+ {sky:["#ff8fab","#ffe5ec"],hill:"#c77dbb",hill2:"#e8a2d8",ground:"#ffd6e8"},
+ {sky:["#8fa8ff","#eaf2ff"],hill:"#7a8fd0",hill2:"#aebff0",ground:"#ffffff"}];
+WORLDS.forEach((w,i)=>Object.assign(w,BRIGHT[i]));
 const SCENES_PER_WORLD=25;
 const FAMILIES=["cottage","lighthouse","pine","roundtree","mushroom","flower","star","moon","cloud","balloon","sailboat","signpost","lamppost","boulder","crystal","tent","windmill","kite","anchor","shell","cactus","palm","igloo","pagoda","castle","bridge","fountain","beehive","birdhouse","teapot","key","gem","crown","rocket","telescope","lantern","umbrella","snowman","pumpkin","acorn","feather","compass","train","ferris","submarine","airship","waterfall","volcano","pyramid","carousel","snowglobe","guitar",
  // 64 more hand-drawn families: harbour animals, fairground food,
@@ -225,6 +250,25 @@ const TOTAL_DIFFS=Array.from({length:TOTAL_SCENES},(_,i)=>7+(i%4)).reduce((a,b)=
 function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const PALETTE=["#ef476f","#ffd166","#06d6a0","#118ab2","#9b5de5","#f15bb5","#ff9f1c","#2ec4b6","#e63946","#4361ee","#80ed99","#ff70a6"];
 // ---------- STATE ----------
+// The voyage accumulates: score, best, stamps, postcards and the
+// cleared-scene set persist across scenes AND across visits
+// (localStorage), so moving to the next harbor never resets the
+// collection. Curated screenshot presets pass explicit numbers;
+// frozen/test runs never write back.
+const PROGRESS_KEY="echoHarborProgressV1";
+let PROGRESS={score:0,best:0,stamps:0,postcards:0,cleared:[]};
+try{const raw=localStorage.getItem(PROGRESS_KEY);
+ if(raw){const p=JSON.parse(raw);
+  if(p&&typeof p==="object")PROGRESS={score:p.score|0,best:p.best|0,
+   stamps:Math.min(TOTAL_SCENES,p.stamps|0),
+   postcards:Math.min(POSTCARDS,p.postcards|0),
+   cleared:Array.isArray(p.cleared)?p.cleared.filter(n=>Number.isInteger(n)&&n>=0&&n<TOTAL_SCENES):[]};}}catch(e){}
+function saveProgress(){
+ if(window.__frozen)return;
+ PROGRESS.score=S.score;PROGRESS.best=Math.max(PROGRESS.best,S.best,S.score);
+ PROGRESS.stamps=S.stamps;PROGRESS.postcards=S.postcards;
+ try{localStorage.setItem(PROGRESS_KEY,JSON.stringify(PROGRESS));}catch(e){}
+}
 let S=null;
 function buildScene(sceneIdx,preset){
  const wi=Math.floor(sceneIdx/SCENES_PER_WORLD)%WORLDS.length;
@@ -250,25 +294,33 @@ function buildScene(sceneIdx,preset){
  // ~44% of panel height): a ground object whose centre is up in the
  // sky band reads as floating no matter how good its shadow is.
  const layout=sceneIdx%4;
+ // Fewer, bigger objects in organic layered compositions — no
+ // straight icon rows, nothing clipped by the panel floor. About
+ // fifteen objects a panel, each large enough to read at 400px,
+ // with breathing room the collision pass can actually defend.
  const spots=[];
  if(layout===0){ // terraces: sky row + three rolling ground rows
-   for(let r=0;r<4;r++)for(let c=0;c<6;c++)
-     spots.push({x:.11+(c/5)*.78+(r%2?.03:-.03),y:[.17,.48,.66,.85][r]+Math.sin(c*1.7+sceneIdx)*.016,row:r});
+   const rows=[{n:4,y:.16},{n:4,y:.47},{n:4,y:.64},{n:4,y:.81}];
+   rows.forEach((rw,r)=>{for(let c=0;c<rw.n;c++){const t=rw.n===1?.5:c/(rw.n-1);
+     spots.push({x:.13+t*.74+(r%2?.035:-.035),
+       y:rw.y+Math.sin(c*1.9+sceneIdx*1.3+r)*.028,row:r});}});
  }else if(layout===1){ // amphitheatre: sky arc + two ground arcs
-   const arcs=[{n:5,y:.19,bow:.05},{n:7,y:.55,bow:.06},{n:8,y:.85,bow:.05}];
+   const arcs=[{n:4,y:.18,bow:.045},{n:5,y:.54,bow:.07},{n:6,y:.82,bow:.05}];
    arcs.forEach((a,r)=>{for(let c=0;c<a.n;c++){const t=c/(a.n-1);
-     spots.push({x:.09+t*.82,y:a.y-Math.sin(t*Math.PI)*a.bow,row:r+1});}});
+     spots.push({x:.11+t*.78,y:a.y-Math.sin(t*Math.PI)*a.bow
+       +Math.sin(c*2.3+sceneIdx)*.014,row:r+1});}});
  }else if(layout===2){ // river: an S-curve of banks on the ground
-   for(let c=0;c<6;c++)spots.push({x:.11+(c/5)*.78,y:.17+Math.sin(c*1.3+sceneIdx)*.028,row:0});
-   for(let i=0;i<14;i++){const t=i/13;
-     spots.push({x:.10+t*.80,y:.57+Math.sin(t*Math.PI*2.2+sceneIdx)*.11+(i%2?.09:0),row:1+Math.floor(t*2.99)});}
+   for(let c=0;c<4;c++)spots.push({x:.14+(c/3)*.72,y:.16+Math.sin(c*1.6+sceneIdx)*.03,row:0});
+   for(let i=0;i<11;i++){const t=i/10;
+     spots.push({x:.11+t*.78,y:.58+Math.sin(t*Math.PI*2.2+sceneIdx)*.105+(i%2?.085:-.01),
+       row:1+Math.floor(t*2.99)});}
  }else{ // rings: hero centre, two ground rings and a sky crown
-   for(let c=0;c<6;c++)spots.push({x:.11+(c/5)*.78,y:.16+Math.abs(c-2.5)*.02,row:0});
-   spots.push({x:.5,y:.58,row:2,heroSpot:true});
-   for(let i=0;i<7;i++){const a=i/7*Math.PI*2+.4;
-     spots.push({x:.5+Math.cos(a)*.29,y:.61+Math.sin(a)*.16,row:2});}
-   for(let i=0;i<10;i++){const a=i/10*Math.PI*2;
-     spots.push({x:.5+Math.cos(a)*.42,y:.63+Math.sin(a)*.22,row:3});}
+   for(let c=0;c<4;c++)spots.push({x:.14+(c/3)*.72,y:.15+Math.abs(c-1.5)*.025,row:0});
+   spots.push({x:.5,y:.57,row:2,heroSpot:true});
+   for(let i=0;i<5;i++){const a=i/5*Math.PI*2+.5;
+     spots.push({x:.5+Math.cos(a)*.30,y:.60+Math.sin(a)*.15,row:2});}
+   for(let i=0;i<6;i++){const a=i/6*Math.PI*2+.25;
+     spots.push({x:.5+Math.cos(a)*.42,y:.62+Math.sin(a)*.20,row:3});}
  }
  let gi=0,fi=0;
  for(const sp of spots){
@@ -278,14 +330,14 @@ function buildScene(sceneIdx,preset){
    // second sun, eagle or comet in the same panel.
    const fam=flying?(fi<flyPool.length?flyPool[fi++]:(fi++,"cloud"))
                     :(gi<groundPool.length?groundPool[gi++]:(gi++,"boulder"));
-   const depth=.70+sp.y*.68; // nearer the viewer = larger
+   const depth=.84+sp.y*.62; // nearer the viewer = larger
    const[col,color2]=pickCol(fam);
    objs.push({fam,col:0,row:sp.row,flying,heroSpot:!!sp.heroSpot,
-     x:Math.min(.90,Math.max(.10,sp.x+(rnd()-.5)*.045)),
-     y:Math.min(.89,Math.max(.14,sp.y+(rnd()-.5)*.04)),
+     x:Math.min(.90,Math.max(.10,sp.x+(rnd()-.5)*.06)),
+     y:Math.min(.845,Math.max(.13,sp.y+(rnd()-.5)*.05)),
      // A comet is a headline sky object, not a speck: half again as
      // big as its row-mates so head and both tails read at 400px.
-     s:depth*(0.92+rnd()*.28)*(flying?1.18:1)*(fam==="comet"?1.55:1),
+     s:depth*(0.96+rnd()*.26)*(flying?1.16:1)*(fam==="comet"?1.6:1),
      alpha:1,color:col,color2,
      face:rnd()<.38,pattern:Math.floor(rnd()*3),tilt:(rnd()-.5)*.14,glow:false,flip:false,hidden:false});
  }
@@ -298,19 +350,20 @@ function buildScene(sceneIdx,preset){
  const hx=.30+rnd()*.16,sx=.68+rnd()*.14;
  const hero=groundObjs.find(o=>o.heroSpot)||pickNear(hx,.56);
  const second=pickNear(sx,.71,hero);
- const HERO_SCALE={cactus:2.42,volcano:2.52,carousel:2.32,ferris:2.32,
-   lighthouse:2.32,waterfall:2.32,pagoda:2.32,pyramid:2.42,submarine:2.32,
-   igloo:2.32,castle:2.32,telescope:2.32,sailboat:2.32,roundtree:2.32,palm:2.32};
- [[hero,HEROES[wi][0],HERO_SCALE[HEROES[wi][0]]||2.20,hero.heroSpot?.5:hx,.56],
-  [second,HEROES[wi][1],1.74,sx,.71]].forEach(([o,fam,sz,tx,ty])=>{
+ const HERO_SCALE={cactus:2.72,volcano:2.82,carousel:2.62,ferris:2.62,
+   lighthouse:2.62,waterfall:2.62,pagoda:2.62,pyramid:2.72,submarine:2.62,
+   igloo:2.62,castle:2.62,telescope:2.62,sailboat:2.62,roundtree:2.62,palm:2.62};
+ [[hero,HEROES[wi][0],HERO_SCALE[HEROES[wi][0]]||2.52,hero.heroSpot?.5:hx,.55],
+  [second,HEROES[wi][1],1.96,sx,.70]].forEach(([o,fam,sz,tx,ty],k)=>{
    o.fam=fam;o.s=sz;o.x=tx;o.y=ty;o.row=2;o.alpha=1;
+   o.hero=k===0;o.second=k===1;
    const[c1,c2]=pickCol(fam);o.color=c1;o.color2=c2;
  });
  // Keep the supporting cast off the hero: anything crowding the
  // centrepiece is nudged sideways so the hero reads clean.
  for(const o of objs){
    if(o===hero||o===second||o.flying)continue;
-   for(const[big,clear]of[[hero,.215],[second,.165]]){
+   for(const[big,clear]of[[hero,.245],[second,.185]]){
      const dx=o.x-big.x,dy=(o.y-big.y)*1.15,d=Math.hypot(dx,dy);
      if(d<clear){const push=(clear-d)+.02;
        o.x=Math.min(.91,Math.max(.09,o.x+(dx>=0?push:-push)));}}
@@ -322,14 +375,14 @@ function buildScene(sceneIdx,preset){
  // everything else slides, mostly sideways, and stays on the
  // ground plane below the horizon. Sky objects get a gentler pass
  // so a comet never hides behind a cloud.
- for(let iter=0;iter<170;iter++){
+ for(let iter=0;iter<260;iter++){
    let moved=false;
    for(let i=0;i<objs.length;i++)for(let j=i+1;j<objs.length;j++){
      const a=objs[i],b=objs[j];
      if(a.flying!==b.flying)continue;
-     const rx=.055*(a.s+b.s),ry=.075*(a.s+b.s);
+     const rx=.062*(a.s+b.s),ry=.082*(a.s+b.s);
      let dx=b.x-a.x,dy=b.y-a.y;
-     const d=Math.hypot(dx/rx,dy/ry),want=a.flying?.82:.90;
+     const d=Math.hypot(dx/rx,dy/ry),want=a.flying?.90:1.0;
      if(d>=want||d===0)continue;
      const push=(want-d)/2+.001;
      const ux=(dx/rx)/d,uy=(dy/ry)/d;
@@ -341,11 +394,49 @@ function buildScene(sceneIdx,preset){
      moved=true;
    }
    for(const o of objs){
-     o.x=Math.min(.915,Math.max(.085,o.x));
-     o.y=o.flying?Math.min(.26,Math.max(.12,o.y))
-                  :Math.min(.89,Math.max(.415,o.y));
+     o.x=Math.min(.905,Math.max(.095,o.x));
+     o.y=o.flying?Math.min(.25,Math.max(.125,o.y))
+                  :Math.min(.845,Math.max(.43,o.y));
    }
    if(!moved)break;
+ }
+ // Repair pass: relaxation can strand a pair in a clamped corner.
+ // Any pair still closer than 0.78 relocates its movable member
+ // to the emptiest candidate spot on its own plane, repeatedly,
+ // until the worst pair in the panel is properly separated.
+ const sepOf=(a,b)=>Math.hypot((b.x-a.x)/(.062*(a.s+b.s)),
+                               (b.y-a.y)/(.082*(a.s+b.s)));
+ for(let repair=0;repair<72;repair++){
+   let worst=null,worstSep=0.84;
+   for(let i=0;i<objs.length;i++)for(let j=i+1;j<objs.length;j++){
+     const a=objs[i],b=objs[j];
+     if(a.flying!==b.flying)continue;
+     const sep=sepOf(a,b);
+     if(sep<worstSep){worstSep=sep;worst=[a,b];}
+   }
+   if(!worst)break;
+   const mover=worst[0]===hero||worst[0]===second?worst[1]
+     :worst[1]===hero||worst[1]===second?worst[0]
+     :(worst[0].s<worst[1].s?worst[0]:worst[1]);
+   if(mover===hero||mover===second)break;
+   let bestSpot=null,bestScore=worstSep;
+   const ys=mover.flying?[.14,.18,.22]:[.46,.53,.60,.67,.74,.81];
+   for(let gx=.12;gx<=.89;gx+=.055)for(const gy of ys){
+     const cand={...mover,x:gx,y:gy};
+     let score=9;
+     for(const o of objs){
+       if(o===mover||o.flying!==mover.flying)continue;
+       score=Math.min(score,sepOf(cand,o));
+     }
+     if(score>bestScore){bestScore=score;bestSpot=[gx,gy];}
+   }
+   if(!bestSpot){
+     // No empty spot at this size: shrink the stranded object a
+     // little and try again rather than leaving the overlap.
+     if(mover.s>.72){mover.s*=.90;continue;}
+     break;
+   }
+   mover.x=bestSpot[0];mover.y=bestSpot[1];
  }
  // No family appears twice in a panel, and hero/second families are
  // unique: duplicates (from weighted pools or the hero swap) are
@@ -380,11 +471,36 @@ function buildScene(sceneIdx,preset){
    const idx=order[k],kind=DIFF_KINDS[(sceneIdx+k)%DIFF_KINDS.length];
    diffs.push({idx,kind,found:false,points:300+50*(k%3)});
  }
+ // Big name labels, at most five a panel, locked identical in
+ // both echoes: hero, second, then the largest ground objects
+ // that carry no vanish/appear difference (a label must never
+ // point at empty ground). Everything else stays unlabelled.
+ const diffKindByObj=new Map(diffs.map(d=>[objs[d.idx],d.kind]));
+ const labelled=[hero,second];
+ const labelCands=objs
+   .filter(o=>o!==hero&&o!==second&&!o.flying
+     &&diffKindByObj.get(o)!=="vanish"&&diffKindByObj.get(o)!=="appear")
+   .sort((a,b)=>b.s-a.s);
+ // Spread the extra labels across the panel instead of stacking
+ // them all along the front row.
+ for(const o of labelCands){
+   if(labelled.length>=5)break;
+   if(labelled.every(q=>Math.hypot(o.x-q.x,(o.y-q.y)*1.3)>.30))
+     labelled.push(o);
+ }
+ for(const o of labelCands){
+   if(labelled.length>=5)break;
+   if(!labelled.includes(o))labelled.push(o);
+ }
+ labelled.forEach(o=>{o.label=o.fam.toUpperCase();});
  const baseTime=mode.id==="rush"?60:120;
- S={sceneIdx,world,worldIdx:wi,layout,mode,objs,diffs,score:preset?.score??0,combo:preset?.combo??0,best:preset?.best??0,
+ S={sceneIdx,world,worldIdx:wi,layout,mode,objs,diffs,
+    score:preset?.score??PROGRESS.score,combo:preset?.combo??0,
+    best:preset?.best??Math.max(PROGRESS.best,PROGRESS.score),
+    scoreAtStart:preset?.score??PROGRESS.score,
     time:preset?.time??baseTime,strikes:preset?.strikes??0,hints:preset?.hints??3,
-    postcards:preset?.postcards??Math.min(POSTCARDS,sceneIdx%POSTCARDS),
-    stamps:preset?.stamps??Math.min(TOTAL_SCENES,sceneIdx),
+    postcards:preset?.postcards??PROGRESS.postcards,
+    stamps:preset?.stamps??PROGRESS.stamps,
     light:preset?.light??.72,lantern:preset?.lantern??{x:.5,y:.45},
     swapped:preset?.swapped??false,
     curtain:preset?.curtain??.42,curtainHalf:preset?.curtainHalf??86,phase:preset?.phase??1.7,
@@ -432,6 +548,25 @@ function drawObj(o,px,py){
  const s=40*o.s,x=px,y=py;
  ctx.save();ctx.translate(x,y);
  if(o.alpha&&o.alpha<1)ctx.globalAlpha=o.alpha;
+ if((o.hero||o.second)&&!o.flying){
+   // Centrepiece treatment: a warm aura halo and sparkle stars
+   // behind the hero (cooler, smaller behind the second), so the
+   // eye lands on the themed hero first in both panels.
+   const R=s*(o.hero?1.28:1.08);
+   const aura=ctx.createRadialGradient(0,-s*.15,4,0,-s*.15,R);
+   aura.addColorStop(0,o.hero?"rgba(255,214,90,.50)":"rgba(140,230,220,.38)");
+   aura.addColorStop(.65,o.hero?"rgba(255,190,80,.18)":"rgba(140,230,220,.12)");
+   aura.addColorStop(1,"rgba(255,214,90,0)");
+   ctx.fillStyle=aura;ctx.beginPath();ctx.arc(0,-s*.15,R,0,7);ctx.fill();
+   ctx.fillStyle=o.hero?"#ffb703":"#2ec4b6";
+   [[-.82,-.78],[.82,-.64],[-.9,.12],[.9,.26],[0,-1.12]].forEach(p=>{
+     if(!o.hero&&Math.abs(p[0])>.85)return;
+     const sx=p[0]*s,sy=p[1]*s,r=s*.11;
+     ctx.beginPath();ctx.moveTo(sx,sy-r);ctx.lineTo(sx+r*.32,sy-r*.32);
+     ctx.lineTo(sx+r,sy);ctx.lineTo(sx+r*.32,sy+r*.32);ctx.lineTo(sx,sy+r);
+     ctx.lineTo(sx-r*.32,sy+r*.32);ctx.lineTo(sx-r,sy);ctx.lineTo(sx-r*.32,sy-r*.32);
+     ctx.closePath();ctx.fill();});
+ }
  if(!o.flying){
    // Grounding: every ground object stands ON something themed —
    // a dirt mound, a stone plinth, a cushion, a cake stand, a
@@ -455,11 +590,34 @@ function drawObj(o,px,py){
    const CAKE=["pizza","cupcake","donut","icecream"];
    const ROAD=["car","bus","tractor","scooter","bicycle"];
    const STAGE=["piano","drum","carousel","ferris"];
-   if(AQUATIC.includes(o.fam)){ // its own pond, with ripples
+   if(o.hero&&!AQUATIC.includes(o.fam)){
+     // stepped gold plinth: the hero stands on a trophy base,
+     // wide enough to anchor the whole composition
+     ctx.fillStyle="#b97a12";ctx.beginPath();
+     ctx.moveTo(-rx*1.08,s*.80);ctx.lineTo(-rx*.92,s*.52);
+     ctx.lineTo(rx*.92,s*.52);ctx.lineTo(rx*1.08,s*.80);
+     ctx.closePath();ctx.fill();outline(2.8);
+     ctx.fillStyle="#ffd166";ctx.beginPath();
+     ctx.ellipse(0,s*.52,rx*.94,s*.10,0,0,7);ctx.fill();outline(2.4);
+     ctx.fillStyle="#ffe9a3";ctx.fillRect(-rx*.86,s*.60,rx*1.72,s*.07);
+     ctx.fillStyle="#fff3b0";
+     for(let i=-2;i<=2;i++){ctx.beginPath();
+       ctx.arc(i*rx*.36,s*.72,s*.045,0,7);ctx.fill();}
+   }else if(o.second&&!AQUATIC.includes(o.fam)){
+     ctx.fillStyle="#1d8a99";ctx.beginPath();
+     ctx.moveTo(-rx*1.02,s*.78);ctx.lineTo(-rx*.88,s*.54);
+     ctx.lineTo(rx*.88,s*.54);ctx.lineTo(rx*1.02,s*.78);
+     ctx.closePath();ctx.fill();outline(2.6);
+     ctx.fillStyle="#8be0d4";ctx.beginPath();
+     ctx.ellipse(0,s*.54,rx*.90,s*.09,0,0,7);ctx.fill();outline(2.2);
+   }else if(AQUATIC.includes(o.fam)){ // its own pond, with ripples
      ctx.fillStyle="rgba(64,164,224,.85)";ctx.beginPath();
      ctx.ellipse(0,s*.60,rx*1.02,s*.19,0,0,7);ctx.fill();
      ctx.fillStyle="rgba(160,225,255,.55)";ctx.beginPath();
      ctx.ellipse(-rx*.25,s*.55,rx*.55,s*.10,-.08,0,7);ctx.fill();
+     if(o.hero||o.second){ctx.strokeStyle=o.hero?"#e8a33d":"#1d8a99";
+       ctx.lineWidth=5;ctx.beginPath();
+       ctx.ellipse(0,s*.60,rx*1.04,s*.20,0,0,7);ctx.stroke();}
      ctx.strokeStyle="rgba(255,255,255,.85)";ctx.lineWidth=2.2;
      ctx.beginPath();ctx.ellipse(0,s*.60,rx*.68,s*.12,0,Math.PI*.15,Math.PI*.85);ctx.stroke();
      ctx.beginPath();ctx.ellipse(rx*.3,s*.66,rx*.34,s*.06,0,Math.PI*1.1,Math.PI*1.85);ctx.stroke();
@@ -524,8 +682,9 @@ function drawObj(o,px,py){
    ctx.fillStyle="rgba(0,0,0,.12)";ctx.beginPath();ctx.ellipse(s*.14,s*.92,s*.38,s*.08,0,0,7);ctx.fill();
  }
  // Seat each stand-borne family exactly on its stand top.
- const LIFT={pizza:.30,icecream:.32,cupcake:.08,clock:.12,bulb:.14,
-   magnet:.08,gift:.10,gem:.10,compass:.05,snowglobe:.12,drum:-.12};
+ const LIFT={pizza:.36,icecream:.16,cupcake:.08,clock:.12,bulb:.14,
+   magnet:.08,gift:.10,gem:.10,compass:.05,snowglobe:.12,drum:-.12,
+   piano:.22,crown:.06};
  if(!o.flying&&LIFT[o.fam])ctx.translate(0,-s*LIFT[o.fam]);
  ctx.rotate(o.tilt||0);if(o.flip)ctx.scale(-1,1);
  if(o.glow){const g=ctx.createRadialGradient(0,0,2,0,0,s*1.5);g.addColorStop(0,"rgba(255,230,120,.95)");g.addColorStop(1,"rgba(255,230,120,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,0,s*1.5,0,7);ctx.fill();}
@@ -655,7 +814,22 @@ function drawObj(o,px,py){
     ctx.beginPath();ctx.moveTo(-s*.12,-s*.05);ctx.lineTo(s*.55,s*.5);ctx.moveTo(s*.32,s*.28);ctx.lineTo(s*.55,s*.12);ctx.moveTo(s*.48,s*.42);ctx.lineTo(s*.72,s*.26);ctx.stroke();break;
   case"gem":tri(-s*.5,-s*.3,s*.5,-s*.3,0,s*.6,C);tri(-s*.5,-s*.3,-s*.22,-s*.62,s*.22,-s*.62,C2);tri(s*.5,-s*.3,s*.22,-s*.62,-s*.22,-s*.62,C);
     ctx.strokeStyle="rgba(255,255,255,.85)";ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(-s*.2,-s*.25);ctx.lineTo(-s*.05,s*.3);ctx.stroke();break;
-  case"crown":ctx.fillStyle=C;ctx.beginPath();ctx.moveTo(-s*.55,s*.4);ctx.lineTo(-s*.6,-s*.35);ctx.lineTo(-s*.2,-s*.02);ctx.lineTo(0,-s*.6);ctx.lineTo(s*.2,-s*.02);ctx.lineTo(s*.6,-s*.35);ctx.lineTo(s*.55,s*.4);ctx.closePath();ctx.fill();outline();dots(0,s*.12,s,C2);break;
+  case"crown":{ // gold crown on its velvet cushion: five points
+    // with orb tips, a jewelled band, a big centre ruby
+    ctx.fillStyle="#ffd43b";ctx.beginPath();
+    ctx.moveTo(-s*.56,s*.38);ctx.lineTo(-s*.62,-s*.34);ctx.lineTo(-s*.30,-s*.04);
+    ctx.lineTo(-s*.20,-s*.52);ctx.lineTo(0,-s*.10);ctx.lineTo(s*.20,-s*.58);
+    ctx.lineTo(s*.30,-s*.04);ctx.lineTo(s*.62,-s*.34);ctx.lineTo(s*.56,s*.38);
+    ctx.closePath();ctx.fill();outline();
+    [[-.62,-.40],[-.20,-.58],[.20,-.64],[.62,-.40]].forEach(p=>
+      circ(p[0]*s,p[1]*s,s*.085,"#ffe9a3"));
+    circ(0,-s*.16,s*.10,"#ffe9a3");
+    box(-s*.56,s*.16,s*1.12,s*.22,"#f5a623");
+    circ(0,s*.27,s*.11,"#e63946");
+    circ(-s*.34,s*.27,s*.075,"#2ec4b6");circ(s*.34,s*.27,s*.075,"#7b2cbf");
+    ctx.fillStyle="rgba(255,255,255,.75)";
+    ctx.beginPath();ctx.ellipse(-s*.34,-s*.12,s*.07,s*.20,.25,0,7);ctx.fill();
+    break;}
   case"rocket":ctx.fillStyle="#f1faee";ctx.beginPath();ctx.ellipse(0,-s*.18,s*.32,s*.62,0,0,7);ctx.fill();outline();
     tri(-s*.3,s*.15,-s*.62,s*.55,-s*.18,s*.5,C);tri(s*.3,s*.15,s*.62,s*.55,s*.18,s*.5,C);circ(0,-s*.3,s*.17,"#7fd8f7");
     tri(-s*.16,s*.48,0,s*.95,s*.16,s*.48,"#ff9f1c");break;
@@ -731,20 +905,68 @@ function drawObj(o,px,py){
   case"pyramid":tri(-s*.72,s*.55,0,-s*.62,s*.72,s*.55,C);tri(0,-s*.62,s*.72,s*.55,s*.1,s*.55,C2);
     ctx.strokeStyle="rgba(90,55,20,.6)";ctx.lineWidth=2.5;[-.25,0,.25].forEach(k=>{ctx.beginPath();ctx.moveTo(k*s- s*.28,s*.55+k*s*.55);ctx.lineTo(k*s+s*.28,s*.55+k*s*.55);ctx.stroke();});
     circ(s*.48,-s*.62,s*.17,"#ffd93b");break;
-  case"carousel":
-    ctx.strokeStyle="#5a3a1a";ctx.lineWidth=s*.07;
-    [-.52,0,.52].forEach(k=>{ctx.beginPath();ctx.moveTo(k*s,-s*.30);ctx.lineTo(k*s,s*.44);ctx.stroke();});
-    [-.52,.52].forEach((k,i)=>{ // horses on poles, heads up, tails flying
-      ctx.fillStyle=i?C2:C;ctx.beginPath();
-      ctx.ellipse(k*s,s*.10,s*.30,s*.17,-.12,0,7);ctx.fill();outline();
-      ctx.beginPath();ctx.moveTo(k*s+s*.16,s*.02);ctx.lineTo(k*s+s*.34,-s*.30);
-      ctx.lineTo(k*s+s*.50,-s*.22);ctx.lineTo(k*s+s*.34,s*.10);ctx.closePath();ctx.fill();outline();
-      tri(k*s+s*.30,-s*.30,k*s+s*.38,-s*.46,k*s+s*.44,-s*.28,"#333a45");
-      tri(k*s-s*.26,s*.02,k*s-s*.48,-s*.16,k*s-s*.34,s*.24,"#333a45");
-      ctx.strokeStyle=i?C2:C;ctx.lineWidth=s*.09;ctx.lineCap="round";
-      ctx.beginPath();ctx.moveTo(k*s-s*.16,s*.22);ctx.lineTo(k*s-s*.26,s*.44);
-      ctx.moveTo(k*s+s*.18,s*.22);ctx.lineTo(k*s+s*.30,s*.42);ctx.stroke();ctx.lineCap="butt";
-      circ(k*s+s*.40,-s*.24,s*.045,"#123");});
+  case"carousel":{
+    // centre mirror column + brass poles
+    box(-s*.13,-s*.30,s*.26,s*.74,"#ffe9a3");
+    ctx.fillStyle=C;[-.18,.02,.22].forEach(k=>{ctx.beginPath();
+      ctx.arc(0,k*s,s*.055,0,7);ctx.fill();});
+    ctx.strokeStyle="#b97a12";ctx.lineWidth=s*.055;ctx.lineCap="round";
+    [-.52,.52].forEach(k=>{ctx.beginPath();
+      ctx.moveTo(k*s,-s*.30);ctx.lineTo(k*s,s*.44);ctx.stroke();});
+    ctx.lineCap="butt";
+    // Two proper galloping horses in profile: arched neck, long
+    // muzzle, pricked ear, flowing mane and tail, four bent legs
+    // with hooves, a saddle blanket and a bridle — white-and-gold
+    // on the left, teal-and-pink on the right.
+    const horse=(cx,body,mane,saddle)=>{
+      const u=s; // unit
+      ctx.strokeStyle=body;ctx.lineWidth=u*.085;ctx.lineCap="round";
+      // legs: front pair reaching forward, hind pair pushing back
+      ctx.beginPath();
+      ctx.moveTo(cx+u*.17,u*.16);ctx.lineTo(cx+u*.30,u*.30);ctx.lineTo(cx+u*.42,u*.28);
+      ctx.moveTo(cx+u*.10,u*.18);ctx.lineTo(cx+u*.16,u*.34);ctx.lineTo(cx+u*.28,u*.38);
+      ctx.moveTo(cx-u*.20,u*.16);ctx.lineTo(cx-u*.34,u*.28);ctx.lineTo(cx-u*.46,u*.24);
+      ctx.moveTo(cx-u*.12,u*.18);ctx.lineTo(cx-u*.18,u*.34);ctx.lineTo(cx-u*.30,u*.40);
+      ctx.stroke();ctx.lineCap="butt";
+      ctx.fillStyle="#333a45";
+      [[.42,.28],[.28,.38],[-.46,.24],[-.30,.40]].forEach(p=>{
+        ctx.beginPath();ctx.arc(cx+p[0]*u,p[1]*u,u*.038,0,7);ctx.fill();});
+      // flowing tail
+      ctx.fillStyle=mane;ctx.beginPath();
+      ctx.moveTo(cx-u*.28,-u*.02);
+      ctx.quadraticCurveTo(cx-u*.52,-u*.10,cx-u*.50,u*.16);
+      ctx.quadraticCurveTo(cx-u*.44,u*.02,cx-u*.34,u*.10);
+      ctx.quadraticCurveTo(cx-u*.40,-u*.06,cx-u*.28,-u*.02);
+      ctx.closePath();ctx.fill();outline(2.4);
+      // body
+      ctx.fillStyle=body;ctx.beginPath();
+      ctx.ellipse(cx,u*.04,u*.32,u*.175,-.06,0,7);ctx.fill();outline();
+      // arched neck + head with muzzle
+      ctx.beginPath();
+      ctx.moveTo(cx+u*.14,-u*.06);
+      ctx.quadraticCurveTo(cx+u*.30,-u*.34,cx+u*.40,-u*.36);
+      ctx.lineTo(cx+u*.56,-u*.24); // forehead to nose
+      ctx.quadraticCurveTo(cx+u*.60,-u*.18,cx+u*.54,-u*.15);
+      ctx.lineTo(cx+u*.42,-u*.16); // jaw
+      ctx.quadraticCurveTo(cx+u*.36,-u*.02,cx+u*.30,u*.10);
+      ctx.closePath();ctx.fill();outline();
+      // ear + mane crest
+      tri(cx+u*.36,-u*.36,cx+u*.40,-u*.50,cx+u*.46,-u*.35,mane);
+      ctx.fillStyle=mane;ctx.beginPath();
+      ctx.moveTo(cx+u*.38,-u*.38);
+      ctx.quadraticCurveTo(cx+u*.16,-u*.30,cx+u*.10,-u*.08);
+      ctx.quadraticCurveTo(cx+u*.22,-u*.16,cx+u*.24,-u*.26);
+      ctx.quadraticCurveTo(cx+u*.30,-u*.18,cx+u*.32,-u*.30);
+      ctx.closePath();ctx.fill();outline(2.2);
+      // saddle blanket + saddle + bridle + eye + nostril
+      ctx.fillStyle=saddle;rr(cx-u*.14,-u*.10,u*.26,u*.20,u*.04);ctx.fill();outline(2.4);
+      ctx.fillStyle="#7a4a21";rr(cx-u*.09,-u*.15,u*.17,u*.08,u*.03);ctx.fill();outline(2.2);
+      ctx.strokeStyle=saddle;ctx.lineWidth=u*.035;
+      ctx.beginPath();ctx.moveTo(cx+u*.44,-u*.30);ctx.lineTo(cx+u*.52,-u*.17);
+      ctx.moveTo(cx+u*.38,-u*.24);ctx.lineTo(cx+u*.54,-u*.20);ctx.stroke();
+      circ(cx+u*.45,-u*.28,u*.032,"#1c1408");
+      circ(cx+u*.545,-u*.19,u*.022,"#1c1408");
+    };
     box(-s*.74,s*.44,s*1.48,s*.18,C2);
     ctx.fillStyle="#ffd93b";
     for(let i=0;i<7;i++){ctx.beginPath();ctx.arc(-s*.63+i*s*.21,s*.53,s*.045,0,7);ctx.fill();}
@@ -760,8 +982,13 @@ function drawObj(o,px,py){
     ctx.lineTo(-s*.80,-s*.30);ctx.closePath();ctx.fill();outline(2.6);
     ctx.fillStyle="#ffd93b";
     for(let i=0;i<6;i++){ctx.beginPath();ctx.arc(-s*.67+i*s*.267,-s*.10,s*.05,0,7);ctx.fill();}
+    // horses in front of the canopy rim, heads and manes clear
+    ctx.save();ctx.translate(0,s*.20);
+    horse(-s*.50,"#ffb703","#e63946","#2ec4b6");
+    horse(s*.50,"#2ec4b6","#7b2cbf","#ffd166");
+    ctx.restore();
     circ(0,-s*.98,s*.11,"#ffd93b");
-    tri(0,-s*1.06,s*.30,-s*.98,0,-s*.90,"#e63946");break;
+    tri(0,-s*1.06,s*.30,-s*.98,0,-s*.90,"#e63946");break;}
   case"snowglobe":circ(0,-s*.12,s*.55,"rgba(190,235,255,.55)");
     tri(-s*.3,s*.3,0,-s*.5,s*.3,s*.3,C);tri(-s*.2,-s*.05,0,-s*.5,s*.2,-s*.05,"#ffffff");
     circ(s*.28,s*.22,s*.14,"#ffffff");circ(s*.28,-s*.02,s*.1,"#ffffff");
@@ -964,11 +1191,25 @@ function drawObj(o,px,py){
   case"donut":circ(0,0,s*.58,"#e0aa6e");ctx.fillStyle=C;ctx.beginPath();ctx.arc(0,0,s*.58,Math.PI*.9,Math.PI*2.05);
     ctx.quadraticCurveTo(s*.3,s*.18,0,s*.05);ctx.quadraticCurveTo(-s*.34,s*.2,-s*.58,-s*.12);ctx.closePath();ctx.fill();outline();
     circ(0,0,s*.2,"#fff8ec");dots(0,-s*.3,s,C2);dots(0,s*.32,s,"#ffffff");break;
-  case"pizza":tri(-s*.68,-s*.5,s*.68,-s*.5,0,s*.82,"#ffd166");
-    ctx.strokeStyle="#d98e4a";ctx.lineWidth=s*.17;ctx.lineCap="round";
-    ctx.beginPath();ctx.moveTo(-s*.68,-s*.52);ctx.lineTo(s*.68,-s*.52);ctx.stroke();ctx.lineCap="butt";
-    circ(-s*.3,-s*.18,s*.16,"#c92a2a");circ(s*.3,-s*.2,s*.16,"#c92a2a");circ(0,s*.28,s*.16,"#c92a2a");
-    circ(-s*.08,-s*.34,s*.09,"#2d8a4e");circ(s*.16,s*.02,s*.09,"#2d8a4e");break;
+  case"pizza":{ // a slice on its cake stand: thick crust arc,
+    // melted cheese drips, pepperoni and basil
+    ctx.fillStyle="#ffd166";ctx.beginPath();
+    ctx.moveTo(-s*.66,-s*.46);ctx.quadraticCurveTo(0,-s*.66,s*.66,-s*.46);
+    ctx.lineTo(s*.08,s*.78);ctx.quadraticCurveTo(0,s*.86,-s*.08,s*.78);
+    ctx.closePath();ctx.fill();outline();
+    ctx.strokeStyle="#d98e4a";ctx.lineWidth=s*.20;ctx.lineCap="round";
+    ctx.beginPath();ctx.moveTo(-s*.66,-s*.50);
+    ctx.quadraticCurveTo(0,-s*.70,s*.66,-s*.50);ctx.stroke();ctx.lineCap="butt";
+    ctx.fillStyle="#ffe9a3";
+    [[-.34,-.28],[.05,-.36],[.38,-.24]].forEach(p=>{
+      ctx.beginPath();ctx.ellipse(p[0]*s,p[1]*s,s*.10,s*.16,0,0,7);ctx.fill();});
+    circ(-s*.30,-s*.14,s*.155,"#c92a2a");circ(s*.30,-s*.16,s*.155,"#c92a2a");
+    circ(0,s*.30,s*.145,"#c92a2a");
+    circ(-s*.30,-s*.14,s*.07,"#e85d5d");circ(s*.30,-s*.16,s*.07,"#e85d5d");
+    ctx.fillStyle="#2d8a4e";
+    [[-.06,-.34],[.16,.04],[-.18,.14]].forEach(p=>{
+      ctx.beginPath();ctx.ellipse(p[0]*s,p[1]*s,s*.10,s*.055,.6,0,7);ctx.fill();});
+    break;}
   case"apple":ctx.fillStyle=C;ctx.beginPath();ctx.moveTo(0,-s*.28);
     ctx.quadraticCurveTo(-s*.62,-s*.62,-s*.58,s*.08);ctx.quadraticCurveTo(-s*.52,s*.66,0,s*.58);
     ctx.quadraticCurveTo(s*.52,s*.66,s*.58,s*.08);ctx.quadraticCurveTo(s*.62,-s*.62,0,-s*.28);ctx.fill();outline();
@@ -1037,10 +1278,23 @@ function drawObj(o,px,py){
     ctx.strokeStyle="#2b3440";ctx.lineWidth=s*.07;ctx.lineCap="round";
     ctx.beginPath();ctx.moveTo(-s*.85,-s*.62);ctx.lineTo(s*.75,-s*.62);ctx.moveTo(-s*.05,-s*.62);ctx.lineTo(-s*.05,-s*.42);ctx.stroke();
     ctx.lineWidth=s*.06;ctx.beginPath();ctx.moveTo(-s*.42,s*.52);ctx.lineTo(s*.42,s*.52);ctx.moveTo(-s*.3,s*.34);ctx.lineTo(-s*.36,s*.52);ctx.moveTo(s*.26,s*.34);ctx.lineTo(s*.34,s*.52);ctx.stroke();ctx.lineCap="butt";break;
-  case"plane":ctx.fillStyle="#f1faee";ctx.beginPath();ctx.ellipse(0,0,s*.85,s*.24,0,0,7);ctx.fill();outline();
-    tri(-s*.12,-s*.08,s*.28,-s*.72,s*.52,-s*.08,C);tri(-s*.05,s*.1,s*.3,s*.62,s*.5,s*.1,C2);
-    tri(-s*.72,-s*.06,-s*.95,-s*.52,-s*.52,-s*.18,C);tri(-s*.72,s*.08,-s*.92,s*.44,-s*.5,s*.18,C2);
-    [-.45,-.2,.05,.3,.55].forEach(k=>circ(k*s,-s*.05,s*.07,"#7fd8f7"));circ(s*.78,0,s*.1,C);break;
+  case"plane":{ // side-profile airliner: nose right, tail fin up
+    tri(-s*.78,-s*.10,-s*.98,-s*.58,-s*.52,-s*.16,C); // tail fin
+    tri(-s*.80,s*.12,-s*.96,s*.40,-s*.54,s*.18,C2); // tail wing
+    ctx.fillStyle="#ffffff";ctx.beginPath();
+    ctx.moveTo(-s*.82,-s*.16);ctx.lineTo(s*.42,-s*.20);
+    ctx.quadraticCurveTo(s*.88,-s*.16,s*.92,s*.02);
+    ctx.quadraticCurveTo(s*.88,s*.20,s*.42,s*.24);
+    ctx.lineTo(-s*.82,s*.18);ctx.quadraticCurveTo(-s*.92,0,-s*.82,-s*.16);
+    ctx.closePath();ctx.fill();outline();
+    ctx.fillStyle=C;ctx.fillRect(-s*.82,s*.10,s*1.62,s*.09); // cheatline
+    tri(-s*.02,s*.16,s*.34,s*.16,s*.02,s*.58,C2); // main wing
+    ctx.fillStyle="#7fd8f7";
+    [-.58,-.36,-.14,.08,.30].forEach(k=>{ctx.beginPath();
+      ctx.arc(k*s,-s*.05,s*.065,0,7);ctx.fill();});
+    ctx.beginPath();ctx.ellipse(s*.66,-s*.06,s*.13,s*.075,-.2,0,7);
+    ctx.fill();outline(2.2); // cockpit
+    break;}
   case"tractor":box(-s*.62,-s*.62,s*.55,s*.72,C);box(-s*.52,-s*.52,s*.36,s*.42,"#bfefff");
     box(-s*.05,-s*.18,s*.66,s*.34,C2);box(s*.42,-s*.62,s*.11,s*.46,"#2b3440");
     circ(-s*.42,s*.42,s*.34,"#2b3440");circ(s*.52,s*.52,s*.22,"#2b3440");
@@ -1068,11 +1322,27 @@ function drawObj(o,px,py){
     ctx.beginPath();ctx.arc(s*.2,s*.16,s*.16,Math.PI*1.7,Math.PI*.6);ctx.stroke();
     ctx.strokeStyle="rgba(255,255,255,.85)";ctx.lineWidth=2;[-.04,.04].forEach(k=>{ctx.beginPath();ctx.moveTo(k*s,-s*.92);ctx.lineTo(k*s,s*.62);ctx.stroke();});
     ctx.restore();break;
-  case"piano":box(-s*.78,-s*.28,s*1.56,s*.62,C);
-    ctx.fillStyle=C;ctx.beginPath();ctx.moveTo(-s*.78,-s*.28);ctx.lineTo(-s*.3,-s*.78);ctx.lineTo(s*.78,-s*.78);ctx.lineTo(s*.78,-s*.28);ctx.closePath();ctx.fill();outline();
-    box(-s*.7,s*.02,s*1.4,s*.24,"#ffffff");
-    ctx.fillStyle="#2b3440";for(let i=0;i<10;i++)if(i%7!==2&&i%7!==6)ctx.fillRect(-s*.66+i*s*.14,s*.02,s*.07,s*.15);
-    box(-s*.66,s*.34,s*.11,s*.4,"#2b3440");box(s*.55,s*.34,s*.11,s*.4,"#2b3440");box(-s*.06,s*.34,s*.11,s*.4,"#2b3440");break;
+  case"piano":{ // grand piano on the stage: raised lid on its
+    // prop stick, sheet music, keyboard, three legs with casters
+    ctx.fillStyle=C;ctx.beginPath();
+    ctx.moveTo(-s*.78,-s*.24);ctx.lineTo(-s*.20,-s*.82);
+    ctx.lineTo(s*.72,-s*.82);ctx.quadraticCurveTo(s*.84,-s*.50,s*.78,-s*.24);
+    ctx.closePath();ctx.fill();outline();
+    ctx.strokeStyle="#5a3a1a";ctx.lineWidth=s*.05;ctx.lineCap="round";
+    ctx.beginPath();ctx.moveTo(s*.30,-s*.26);ctx.lineTo(s*.52,-s*.72);ctx.stroke();
+    ctx.lineCap="butt";
+    box(-s*.78,-s*.28,s*1.56,s*.60,C);
+    box(-s*.34,-s*.52,s*.30,s*.26,"#fff8ec"); // sheet music
+    ctx.strokeStyle="#8a97a5";ctx.lineWidth=2;
+    [-.46,-.40,-.34].forEach(k=>{ctx.beginPath();
+      ctx.moveTo(-s*.30,k*s);ctx.lineTo(-s*.08,k*s);ctx.stroke();});
+    box(-s*.70,s*.00,s*1.40,s*.26,"#ffffff");
+    ctx.fillStyle="#2b3440";for(let i=0;i<10;i++)if(i%7!==2&&i%7!==6)ctx.fillRect(-s*.66+i*s*.14,s*.00,s*.07,s*.16);
+    box(-s*.66,s*.32,s*.12,s*.38,"#2b3440");box(s*.54,s*.32,s*.12,s*.38,"#2b3440");
+    box(-s*.06,s*.32,s*.12,s*.38,"#2b3440");
+    ctx.fillStyle="#ffd166";
+    [-.60,0,.60].forEach(k=>{ctx.beginPath();ctx.arc(k*s,s*.73,s*.05,0,7);ctx.fill();});
+    break;}
   case"bell":ctx.fillStyle=C;ctx.beginPath();ctx.moveTo(-s*.5,s*.34);
     ctx.quadraticCurveTo(-s*.44,-s*.5,0,-s*.56);ctx.quadraticCurveTo(s*.44,-s*.5,s*.5,s*.34);
     ctx.quadraticCurveTo(0,s*.5,-s*.5,s*.34);ctx.fill();outline();
@@ -1266,14 +1536,14 @@ function shade(hex,f){
 }
 function drawBackground(px,world,rnd){
  const wi=S?S.worldIdx:0;
- const dark=[1,5,8,13,15,16].includes(wi);
+ const dark=[]; // every world is a bright postcard now
  // Horizon sits high (~43%): the ground plane owns the lower
  // 57% of the panel, so every ground row stands on ground and
  // only the sky row lives in the sky.
  const g=ctx.createLinearGradient(0,PANEL_Y,0,PANEL_Y+PANEL_H);
- g.addColorStop(0,shade(world.sky[0],.82));g.addColorStop(.18,world.sky[0]);
+ g.addColorStop(0,world.sky[0]);g.addColorStop(.18,world.sky[0]);
  g.addColorStop(.40,world.sky[1]);
- g.addColorStop(.43,world.ground);g.addColorStop(1,shade(world.ground,.52));
+ g.addColorStop(.43,world.ground);g.addColorStop(1,shade(world.ground,.84));
  ctx.fillStyle=g;ctx.fillRect(px,PANEL_Y,PANEL_W,PANEL_H);
  // soft diagonal light from the sun corner + drifting colour bands,
  // so no sky is ever one flat wash
@@ -1289,8 +1559,8 @@ function drawBackground(px,world,rnd){
      PANEL_W*.30,PANEL_H*.055,-.16,0,7);ctx.fill();}
  ctx.globalAlpha=1;
  // sky texture: stars/embers in dark worlds, sparkle in bright ones
- for(let i=0;i<(dark?70:26);i++){
-   ctx.fillStyle=dark?(rnd()<.25?world.accent:"rgba(255,255,255,.9)"):"rgba(255,255,255,.75)";
+ for(let i=0;i<34;i++){
+   ctx.fillStyle=rnd()<.4?world.accent:"rgba(255,255,255,.9)";
    ctx.globalAlpha=.35+rnd()*.65;
    ctx.beginPath();ctx.arc(px+rnd()*PANEL_W,PANEL_Y+rnd()*PANEL_H*.38,.9+rnd()*2.1,0,7);ctx.fill();
  }
@@ -1307,7 +1577,7 @@ function drawBackground(px,world,rnd){
  ctx.globalAlpha=cornerTaken?.45:1;
  ctx.fillStyle=halo;ctx.beginPath();ctx.arc(sx,sy,105,0,7);ctx.fill();
  ctx.globalAlpha=1;
- if([1,8,13].includes(wi)){
+ if([].includes(wi)){ // bright dawn everywhere: a sun, never a dark sky
    if(!hasMoonObj&&!cornerTaken){
      ctx.fillStyle=world.sun;ctx.beginPath();ctx.arc(sx,sy,27,0,7);ctx.fill();outline(3);
      ctx.fillStyle=world.sky[0];ctx.beginPath();ctx.arc(sx+13,sy-7,23,0,7);ctx.fill();
@@ -1439,12 +1709,12 @@ function drawBackground(px,world,rnd){
      x+=w;
    }
    ctx.globalAlpha=1;};
- ridge(.455,.135,.36);
- ridge(.475,.16,.60);
+ ridge(.455,.125,.26);
+ ridge(.475,.15,.42);
  // mid hills
  const hg=ctx.createLinearGradient(0,PANEL_Y+PANEL_H*.44,0,PANEL_Y+PANEL_H);
- hg.addColorStop(0,world.hill2);hg.addColorStop(.45,shade(world.ground,.92));
- hg.addColorStop(1,shade(world.ground,.55));
+ hg.addColorStop(0,world.hill2);hg.addColorStop(.45,shade(world.ground,1.0));
+ hg.addColorStop(1,shade(world.ground,.86));
  ctx.fillStyle=hg;ctx.beginPath();ctx.moveTo(px,PANEL_Y+PANEL_H*.545);
  for(let i=0;i<8;i++)ctx.quadraticCurveTo(px+PANEL_W*(i+.5)/8,
    PANEL_Y+PANEL_H*(i%2?.435:.555),px+PANEL_W*(i+1)/8,PANEL_Y+PANEL_H*.545);
@@ -1483,7 +1753,7 @@ function drawBackground(px,world,rnd){
  // ground strata: wavy bands so no big flat field survives
  for(let b=0;b<4;b++){
    const by=PANEL_Y+PANEL_H*(.565+b*.11);
-   ctx.fillStyle=b%2?"rgba(255,255,255,.09)":"rgba(0,0,0,.13)";
+   ctx.fillStyle=b%2?"rgba(255,255,255,.16)":"rgba(120,80,20,.07)";
    ctx.beginPath();ctx.moveTo(px,by);
    for(let i=0;i<6;i++)ctx.quadraticCurveTo(px+PANEL_W*(i+.5)/6,
      by+(i%2?-9:9),px+PANEL_W*(i+1)/6,by);
@@ -1568,16 +1838,16 @@ function drawBackground(px,world,rnd){
    for(let i=0;i<=11;i++){const fx=px+16+i*(PANEL_W-32)/11;ctx.fillRect(fx-3,fy-8,6,28);}
  }
  // foreground fringe + vignette frame the panel
- ctx.fillStyle=shade(world.hill,.55);ctx.globalAlpha=.8;
+ ctx.fillStyle=shade(world.hill,.85);ctx.globalAlpha=.55;
  for(let i=0;i<26;i++){
-   const gx=px+8+i*(PANEL_W-16)/25,gh=10+((i*29+wi*7)%16);
+   const gx=px+8+i*(PANEL_W-16)/25,gh=7+((i*29+wi*7)%11);
    ctx.beginPath();ctx.moveTo(gx-9,PANEL_Y+PANEL_H);ctx.lineTo(gx,PANEL_Y+PANEL_H-gh);
    ctx.lineTo(gx+9,PANEL_Y+PANEL_H);ctx.closePath();ctx.fill();
  }
  ctx.globalAlpha=1;
  const vg=ctx.createRadialGradient(px+PANEL_W/2,PANEL_Y+PANEL_H/2,PANEL_H*.42,
    px+PANEL_W/2,PANEL_Y+PANEL_H/2,PANEL_H*.86);
- vg.addColorStop(0,"rgba(0,0,0,0)");vg.addColorStop(1,"rgba(0,0,0,.20)");
+ vg.addColorStop(0,"rgba(0,0,0,0)");vg.addColorStop(1,"rgba(90,50,10,.07)");
  ctx.fillStyle=vg;ctx.fillRect(px,PANEL_Y,PANEL_W,PANEL_H);
 }
 function drawForeground(px){
@@ -1588,7 +1858,7 @@ function drawForeground(px){
  // hide a difference centre.
  const rnd=mulberry32(999+S.seed*17),wi=S.worldIdx;
  const fringe=(alpha,hMin,hVar,off)=>{
-   ctx.fillStyle=shade(S.world.hill,.5);ctx.globalAlpha=alpha;
+   ctx.fillStyle=shade(S.world.hill,.88);ctx.globalAlpha=alpha;
    for(let i=0;i<30;i++){
      const gx=px+6+off+i*(PANEL_W-12)/29,gh=hMin+((i*37+wi*11)%hVar);
      ctx.beginPath();ctx.moveTo(gx-11,PANEL_Y+PANEL_H);
@@ -1597,11 +1867,11 @@ function drawForeground(px){
      ctx.closePath();ctx.fill();
    }
    ctx.globalAlpha=1;};
- fringe(.45,16,20,0);
- fringe(.85,8,15,9);
+ fringe(.32,11,14,0);
+ fringe(.55,6,10,9);
  for(const cx of[px+16,px+PANEL_W-16]){ // corner leaf clusters
    for(let i=0;i<5;i++){
-     ctx.fillStyle=shade(S.world.hill2,.55+i*.12);ctx.globalAlpha=.9;
+     ctx.fillStyle=shade(S.world.hill2,.85+i*.08);ctx.globalAlpha=.8;
      ctx.beginPath();
      ctx.ellipse(cx+(rnd()-.5)*36,PANEL_Y+PANEL_H-6-rnd()*16,
        13+rnd()*13,7+rnd()*6,(rnd()-.5)*.9,0,7);ctx.fill();
@@ -1631,6 +1901,32 @@ function drawPanel(px,isRight){
  const sorted=[...S.objs].sort((a,b)=>a.y-b.y); // painter: back to front
  for(const o of sorted){const d=isRight?mutated(o):leftObj(o);const[x,y]=panelPos(o,px,mirror,isRight);drawObj(d,x,y);}
  drawForeground(px);
+ // Name labels: at most five, big white pills with dark text,
+ // identical in both panels (same objects, same words, same
+ // spots — mirror mode mirrors the spot with its object).
+ // Anti-overlap: a pill that would hit an earlier pill slides
+ // down, then up, until it sits clear. Drawn after the found
+ // rings and points pills so a label is never buried under them.
+ const drawLabels=()=>{const placed=[];
+  for(const o of S.objs.filter(v=>v.label)){
+   const d=isRight?mutated(o):leftObj(o);if(d.hidden)continue;
+   const[x,y]=panelPos(o,px,mirror,isRight);
+   ctx.font="bold 14.5px Verdana";ctx.textAlign="center";
+   const w=ctx.measureText(o.label).width+22,h=24;
+   let lx=Math.max(px+4,Math.min(px+PANEL_W-w-4,x-w/2));
+   let ly=Math.min(PANEL_Y+PANEL_H-h-4,y+40*o.s*.84);
+   for(let guard=0;guard<10;guard++){
+     const hit=placed.find(q=>lx<q[0]+q[2]&&lx+w>q[0]&&ly<q[1]+h&&ly+h>q[1]);
+     if(!hit)break;
+     ly=hit[1]+h+3;
+     if(ly>PANEL_Y+PANEL_H-h-4)ly=hit[1]-h-3;
+   }
+   placed.push([lx,ly,w]);
+   ctx.fillStyle=o.hero?"#ffd166":"rgba(255,252,244,.96)";
+   rr(lx,ly,w,h,12);ctx.fill();
+   ctx.strokeStyle=o.hero?"#a63d00":"rgba(90,58,20,.75)";ctx.lineWidth=2.2;ctx.stroke();
+   ctx.fillStyle="#33200e";ctx.fillText(o.label,lx+w/2,ly+17);
+  }};
  if(isRight&&S.mode.id==="night"){
    ctx.fillStyle="rgba(8,10,40,.15)";ctx.fillRect(px,PANEL_Y,PANEL_W,PANEL_H);
    for(const o of S.objs){if(o.row>=2){const[x,y]=panelPos(o,px,false);
@@ -1645,31 +1941,31 @@ function drawPanel(px,isRight){
    ctx.strokeStyle="#fff";ctx.lineWidth=1.8;ctx.stroke();
    ctx.fillStyle="#fff";ctx.font="bold 13px Verdana";ctx.textAlign="center";ctx.fillText("✓",x+25*o.s,y-25*o.s+4.5);
    if(!isRight){
-     let pillX=Math.max(px+4,Math.min(px+PANEL_W-68,x-32+(k%2?36:-36)));
-     let py=Math.max(PANEL_Y+48,y-46*o.s-40);
+     // Points pill hugs its object: centred just above the ring,
+     // sliding sideways only to dodge another pill.
+     let pillX=Math.max(px+4,Math.min(px+PANEL_W-64,x-30));
+     let py=Math.max(PANEL_Y+46,y-33*o.s-27);
      for(let guard=0;guard<8;guard++){
-       const hit=pillPos.find(q=>Math.abs(q[0]-pillX)<70&&Math.abs(q[1]-py)<33);
+       const hit=pillPos.find(q=>Math.abs(q[0]-pillX)<66&&Math.abs(q[1]-py)<30);
        if(!hit)break;
-       py=hit[1]-35;if(py<PANEL_Y+48){py=hit[1]+35;pillX=Math.min(px+PANEL_W-68,pillX+72);}
+       pillX=Math.max(px+4,Math.min(px+PANEL_W-64,pillX+(pillX<px+PANEL_W/2?68:-68)));
+       if(guard>3)py=Math.max(PANEL_Y+46,py-32);
      }
-     const heroO=S.objs.find(o=>o.s>=1.9);
-     if(heroO){const[hx2,hy2]=panelPos(heroO,px,mirror,isRight);
-       if(Math.abs(pillX+32-hx2)<105&&Math.abs(py+14-hy2)<95)
-         pillX=Math.max(px+4,Math.min(px+PANEL_W-68,pillX+(pillX+32<hx2?-82:82)));}
      pillPos.push([pillX,py]);
-     ctx.fillStyle="#5a3205";rr(pillX,py,64,28,14);ctx.fill();
+     ctx.fillStyle="#5a3205";rr(pillX,py,60,26,13);ctx.fill();
      ctx.strokeStyle="rgba(255,255,255,.85)";ctx.lineWidth=1.8;ctx.stroke();
-     ctx.fillStyle="#ffd166";ctx.font="bold 17px Verdana";ctx.fillText("+"+d.points,pillX+32,py+19.5);}
+     ctx.fillStyle="#ffd166";ctx.font="bold 16px Verdana";ctx.fillText("+"+d.points,pillX+30,py+18.5);}
  });
+ drawLabels();
  if(S.mode.id==="lantern"){
    // Lantern mode: both panels go dark except a warm circle of light
    // that follows the cursor at the SAME relative spot in both panels.
    const lx=px+S.lantern.x*PANEL_W,ly=PANEL_Y+S.lantern.y*PANEL_H,R=218;
    const dark=ctx.createRadialGradient(lx,ly,R*.25,lx,ly,R*1.7);
-   dark.addColorStop(0,"rgba(4,6,26,0)");
-   dark.addColorStop(.5,"rgba(4,6,26,.10)");
-   dark.addColorStop(.75,"rgba(4,6,26,.42)");
-   dark.addColorStop(1,"rgba(4,6,26,.64)");
+   dark.addColorStop(0,"rgba(30,20,60,0)");
+   dark.addColorStop(.5,"rgba(30,20,60,.06)");
+   dark.addColorStop(.75,"rgba(30,20,60,.26)");
+   dark.addColorStop(1,"rgba(30,20,60,.44)");
    ctx.fillStyle=dark;ctx.fillRect(px,PANEL_Y,PANEL_W,PANEL_H);
    const warm=ctx.createRadialGradient(lx,ly,4,lx,ly,R);
    warm.addColorStop(0,"rgba(255,214,120,.34)");
@@ -1697,7 +1993,7 @@ function drawPanel(px,isRight){
    const slitX=px+S.curtain*PANEL_W,half=S.curtainHalf;
    const drape=(x0,x1)=>{
      const g=ctx.createLinearGradient(x0,0,x1,0);
-     g.addColorStop(0,"#4a0e2e");g.addColorStop(.5,"#7b1e4d");g.addColorStop(1,"#4a0e2e");
+     g.addColorStop(0,"#8e2455");g.addColorStop(.5,"#c94f7c");g.addColorStop(1,"#8e2455");
      ctx.fillStyle=g;ctx.fillRect(x0,PANEL_Y,x1-x0,PANEL_H);
      ctx.strokeStyle="rgba(255,180,200,.28)";ctx.lineWidth=3;
      for(let fx=x0+16;fx<x1-6;fx+=34){ctx.beginPath();ctx.moveTo(fx,PANEL_Y);
@@ -1712,7 +2008,7 @@ function drawPanel(px,isRight){
    // scalloped valance across the top sells the theatre curtain
    // even when the drapes are drawn wide open
    const vg2=ctx.createLinearGradient(0,PANEL_Y,0,PANEL_Y+34);
-   vg2.addColorStop(0,"#7b1e4d");vg2.addColorStop(1,"#4a0e2e");
+   vg2.addColorStop(0,"#c94f7c");vg2.addColorStop(1,"#8e2455");
    ctx.fillStyle=vg2;ctx.fillRect(px,PANEL_Y,PANEL_W,24);
    for(let vx=px+17;vx<px+PANEL_W;vx+=34){
      ctx.beginPath();ctx.arc(vx,PANEL_Y+24,17,0,Math.PI);ctx.fill();}
@@ -1730,8 +2026,8 @@ function drawPanel(px,isRight){
    // while you click from memory; the ring counts down to the blink.
    const cyc=S.phase%3.4,shown=cyc<1.25;
    if(!shown){
-     ctx.fillStyle="rgba(16,20,52,.82)";ctx.fillRect(px,PANEL_Y,PANEL_W,PANEL_H);
-     ctx.fillStyle="#ffe9a3";ctx.font="bold 30px Verdana";ctx.textAlign="center";
+     ctx.fillStyle="rgba(70,80,160,.72)";ctx.fillRect(px,PANEL_Y,PANEL_W,PANEL_H);
+     ctx.fillStyle="#ffe9a3";ctx.font="bold 34px Verdana";ctx.textAlign="center";
      ctx.fillText("REMEMBER…",px+PANEL_W/2,PANEL_Y+PANEL_H/2-14);
      ctx.font="17px Verdana";ctx.fillStyle="#cdd7ff";
      ctx.fillText("click where the echoes were — next flash soon",px+PANEL_W/2,PANEL_Y+PANEL_H/2+22);
@@ -1744,7 +2040,7 @@ function drawPanel(px,isRight){
  if(isRight&&S.mode.id==="sonar"){
    // Sonar mode: fog covers the echo panel; every click pings a ring
    // of clarity that stays lit, so you map the harbour by sound.
-   ctx.fillStyle="rgba(10,24,54,.78)";ctx.fillRect(px,PANEL_Y,PANEL_W,PANEL_H);
+   ctx.fillStyle="rgba(50,110,170,.62)";ctx.fillRect(px,PANEL_Y,PANEL_W,PANEL_H);
    for(const p of S.pings){
      const cx=px+p.x*PANEL_W,cy=PANEL_Y+p.y*PANEL_H,R=p.r*PANEL_W;
      const g=ctx.createRadialGradient(cx,cy,R*.1,cx,cy,R);
@@ -1770,9 +2066,9 @@ function drawPanel(px,isRight){
  if(S.wrongFlash&&((S.wrongFlash.right&&isRight)||(!S.wrongFlash.right&&!isRight))){
    const{x,y}=S.wrongFlash;ctx.strokeStyle="#ff2e4d";ctx.lineWidth=7;
    ctx.beginPath();ctx.moveTo(x-18,y-18);ctx.lineTo(x+18,y+18);ctx.moveTo(x+18,y-18);ctx.lineTo(x-18,y+18);ctx.stroke();}
- ctx.fillStyle=isRight?"rgba(138,90,18,.92)":"rgba(20,14,8,.82)";rr(px+12,PANEL_Y+10,isRight?174:126,30,15);ctx.fill();
- ctx.strokeStyle="rgba(255,209,102,.7)";ctx.lineWidth=1.6;ctx.stroke();
- ctx.fillStyle="#fff";ctx.font="bold 16px Verdana";ctx.textAlign="center";
+ ctx.fillStyle=isRight?"#8a5a12":"#241708";rr(px+12,PANEL_Y+10,isRight?174:126,32,16);ctx.fill();
+ ctx.strokeStyle="#ffd166";ctx.lineWidth=2;ctx.stroke();
+ ctx.fillStyle="#fff";ctx.font="bold 17px Verdana";ctx.textAlign="center";
  ctx.fillText(isRight?(S.mode.id==="mirror"?"MIRRORED ECHO":S.mode.id==="swap"?"ECHO ⇄ SWAPPED":"SECOND ECHO"):"ORIGINAL",px+12+(isRight?87:63),PANEL_Y+31);
  ctx.restore();
  ctx.strokeStyle=S.world.accent;ctx.lineWidth=5;rr(px,PANEL_Y,PANEL_W,PANEL_H,18);ctx.stroke();
@@ -1801,18 +2097,40 @@ function drawMascot(){
  ctx=main;
 }
 function drawPostcard(c,i,on){
+ // Every card is a different little painting of its world: the
+ // hero, the mascot, the second and six more themed families,
+ // each on its own sky, sun spot and hill line — never the same
+ // mascot nine times.
  const main=ctx;ctx=c.getContext("2d");
- const w=S.world,g=ctx.createLinearGradient(0,0,0,84);
- g.addColorStop(0,w.sky[0]);g.addColorStop(.62,w.sky[1]);g.addColorStop(.63,w.ground);g.addColorStop(1,w.ground);
+ const w=S.world,wi=S.worldIdx;
+ const pool=WORLD_POOLS[wi];
+ const fams=[HEROES[wi][0],MASCOT_FAM[wi],HEROES[wi][1],
+   ...pool.g.filter(f=>f!==HEROES[wi][0]&&f!==HEROES[wi][1]
+     &&f!==MASCOT_FAM[wi])];
+ const fam=fams[i%fams.length];
+ const skies=[[w.sky[0],w.sky[1]],[w.sky[1],w.sky[0]],
+   [WORLD_PAL[wi][3],w.sky[1]],[w.sky[0],"#ffffff"]];
+ const sk=skies[i%skies.length];
+ const g=ctx.createLinearGradient(0,0,0,84);
+ g.addColorStop(0,sk[0]);g.addColorStop(.60,sk[1]);
+ g.addColorStop(.61,w.ground);g.addColorStop(1,w.ground);
  ctx.fillStyle=g;ctx.fillRect(0,0,72,84);
- ctx.fillStyle=w.sun;ctx.beginPath();ctx.arc(58,15,8,0,7);ctx.fill();
- ctx.fillStyle=w.hill;ctx.beginPath();ctx.moveTo(0,56);
- ctx.quadraticCurveTo(18,38,36,52);ctx.quadraticCurveTo(54,64,72,50);
+ ctx.fillStyle=w.sun;ctx.beginPath();
+ ctx.arc(12+(i*13)%48,12+(i*7)%10,7.5,0,7);ctx.fill();
+ ctx.strokeStyle="rgba(90,50,10,.5)";ctx.lineWidth=1.6;ctx.stroke();
+ ctx.fillStyle=i%2?w.hill2:w.hill;ctx.beginPath();ctx.moveTo(0,58);
+ ctx.quadraticCurveTo(14,40+((i*11)%14),36,52);
+ ctx.quadraticCurveTo(54,64-((i*7)%10),72,50);
  ctx.lineTo(72,84);ctx.lineTo(0,84);ctx.closePath();ctx.fill();
- drawObj({fam:MASCOT_FAM[S.worldIdx],flying:true,s:.52,color:w.accent,color2:"#ffd166",
-   face:on,pattern:i%3,tilt:0,flip:i%2===1,glow:on,hidden:false,alpha:1},36,44);
- ctx.fillStyle="rgba(20,14,8,.85)";ctx.font="bold 10px Verdana";ctx.textAlign="center";
- ctx.fillText((on?"★ ":"☆ ")+(i+1)+"/"+POSTCARDS_PER_WORLD,36,79);
+ const nat=NATURAL[fam];
+ drawObj({fam,flying:true,s:.56,
+   color:nat?nat[0]:WORLD_PAL[wi][i%WORLD_PAL[wi].length],
+   color2:nat?nat[1]:WORLD_PAL[wi][(i+2)%WORLD_PAL[wi].length],
+   face:on&&i%3===1,pattern:i%3,tilt:0,flip:i%2===1,glow:on,
+   hidden:false,alpha:1},36,42);
+ ctx.fillStyle="rgba(255,252,244,.92)";rr(14,66,44,15,7);ctx.fill();
+ ctx.fillStyle="#33200e";ctx.font="bold 10.5px Verdana";ctx.textAlign="center";
+ ctx.fillText((on?"★ ":"☆ ")+(i+1)+"/"+POSTCARDS_PER_WORLD,36,77.5);
  ctx=main;
 }
 function render(){
@@ -1826,9 +2144,10 @@ function render(){
  document.getElementById("combo").textContent="COMBO ×"+S.combo+" · BEST "+fmt(S.best);
  drawMascot();
  document.getElementById("mascotName").textContent=S.world.mname;
- document.getElementById("found").textContent="FOUND "+found+" / "+S.diffs.length+" · "+(S.diffs.length-found)+" to go";
+ document.getElementById("found").textContent="★ FOUND "+found+" / "+S.diffs.length;
  document.getElementById("foundDots").innerHTML=S.diffs.map(d=>'<span class="'+(d.found?"on":"")+'">'+(d.found?"✓":"")+"</span>").join("");
- document.getElementById("stampLine").textContent="★ STAMPS "+S.stamps+" / "+TOTAL_SCENES+" scenes";
+ document.getElementById("stampLine").textContent="STAMPS "+S.stamps+"/"+TOTAL_SCENES+" · "+Math.round(S.stamps/TOTAL_SCENES*100)+"%";
+ document.getElementById("stampLine").style.fontSize="16px";
  document.getElementById("stampBar").style.width=Math.round(S.stamps/TOTAL_SCENES*100)+"%";
  const t=Math.max(0,S.time);
  document.getElementById("timer").textContent=S.mode.id==="zen"?"no timer":Math.floor(t/60)+":"+String(t%60).padStart(2,"0")+(S.mode.id==="rush"?" ×2 PTS":"");
@@ -1842,11 +2161,11 @@ function render(){
    ?"CHAIN NEXT: "+nextChain.kind.toUpperCase()+" → "+S.diffs.filter(d=>!d.found).slice(1,3).map(d=>d.kind).join(" → ")
    :"QUEST: clear Scene "+(S.sceneIdx+1)+" → gate "+gate;
  const unlocked=ACHIEVEMENTS.filter((a,i)=>achievementMet(i)).length;
- document.getElementById("achRow").innerHTML="<b>"+unlocked+" / "+ACHIEVEMENTS.length+" achievements</b> · "+
-   ACHIEVEMENTS.map((a,i)=>'<span title="'+a[0]+'" style="opacity:'+(achievementMet(i)?1:.28)+'">★</span>').join("");
+ document.getElementById("achRow").innerHTML="<b>★ "+unlocked+"/"+ACHIEVEMENTS.length+" achievements</b> "+
+   ACHIEVEMENTS.map((a,i)=>'<span title="'+a[0]+'" style="font-size:12px;opacity:'+(achievementMet(i)?1:.28)+'">★</span>').join("");
  if(S.msg)document.getElementById("msg").textContent=S.msg;
  const worldCards=Math.min(POSTCARDS_PER_WORLD,Math.max(0,S.postcards-S.worldIdx*POSTCARDS_PER_WORLD));
- document.getElementById("postTitle").textContent="POSTCARDS "+S.postcards+" / "+POSTCARDS+" · this world "+worldCards+"/"+POSTCARDS_PER_WORLD;
+ document.getElementById("postTitle").textContent="POSTCARDS "+S.postcards+"/"+POSTCARDS+" · "+worldCards+"/"+POSTCARDS_PER_WORLD+" here";
  const gridKey=S.worldIdx+"-"+worldCards;
  if(render._gridKey!==gridKey){
    render._gridKey=gridKey;
@@ -1880,9 +2199,17 @@ function clickAt(mx,my){
      S.score+=pts;S.best=Math.max(S.best,S.score);S.hintFlash=null;
      if(S.mode.id==="swap")S.swapped=!S.swapped;
      S.msg="Echo found ("+d.kind+")! +"+pts+" pts"+(S.mode.id==="swap"?" — panels swapped!":"");
-     if(S.diffs.every(v=>v.found)){S.over=true;S.postcards=Math.min(POSTCARDS,S.postcards+1);
-       S.stamps=Math.min(TOTAL_SCENES,S.stamps+1);
-       S.msg="Scene cleared! Stamp + postcard earned. Press N for next scene.";}
+     if(S.diffs.every(v=>v.found)){S.over=true;
+       // A scene stamps the album once, ever: replaying a cleared
+       // harbor still scores, but never double-counts collection.
+       if(!PROGRESS.cleared.includes(S.sceneIdx)){
+         PROGRESS.cleared.push(S.sceneIdx);
+         S.postcards=Math.min(POSTCARDS,S.postcards+1);
+         S.stamps=Math.min(TOTAL_SCENES,S.stamps+1);
+         S.msg="Scene cleared! Stamp + postcard earned. Press N for next scene.";
+       }else S.msg="Scene cleared again — stamp already in the album. Press N.";
+     }
+     saveProgress();
      render();return"found:"+d.kind;
    }}
  if(S.mode.id!=="zen"){S.strikes++;S.combo=0;}
@@ -1913,8 +2240,12 @@ cv.addEventListener("touchmove",e=>{const r=cv.getBoundingClientRect(),t=e.touch
 document.getElementById("hintBtn").addEventListener("click",useHint);
 addEventListener("keydown",e=>{
  if(e.key==="h"||e.key==="H")useHint();
- if(e.key==="r"||e.key==="R"){buildScene(S.sceneIdx);render();}
- if(e.key==="n"||e.key==="N"){buildScene((S.sceneIdx+1)%TOTAL_SCENES);render();}
+ if(e.key==="r"||e.key==="R"){ // retry: scene points roll back,
+   // the voyage collection (stamps/postcards/best) never does
+   const keep={score:S.scoreAtStart,best:S.best,stamps:S.stamps,postcards:S.postcards};
+   buildScene(S.sceneIdx,keep);render();}
+ if(e.key==="n"||e.key==="N"){saveProgress();
+   buildScene((S.sceneIdx+1)%TOTAL_SCENES);render();}
 });
 setInterval(()=>{if(S&&!S.over&&S.mode.id!=="zen"&&!window.__frozen){
   S.time--;if(S.time<=0){S.time=0;S.over=true;S.msg="Time up! Press R to retry.";}render();}},1000);
@@ -1923,14 +2254,16 @@ setInterval(()=>{if(S&&!S.over&&!window.__frozen&&
   (S.mode.id==="drift"||S.mode.id==="flash"||S.mode.id==="curtain")){
   S.phase+=.14;render();}},140);
 // ---------- CURATED SCREENSHOT SCENES + TEST ----------
+// Four bright key-art harbors, four modes, one accumulating
+// voyage: score, stamps and postcards all climb shot to shot.
 const PRESETS={
- 1:{scene:137,mode:"curtain",score:18480,combo:4,best:23900,time:41,found:3,strikes:0,hints:3,postcards:49,stamps:118,curtain:.5,curtainHalf:256,
-    msg:"Slide the curtain to peek through"},
- 2:{scene:213,mode:"chain",  score:26960,combo:7,best:31400,time:88,found:4,strikes:1,hints:2,postcards:79,stamps:196,
+ 1:{scene:8,  mode:"classic",score:12480,combo:5,best:15900,time:83,found:4,strikes:0,hints:3,postcards:6,stamps:8,
+    msg:"Click either panel where they disagree"},
+ 2:{scene:252,mode:"chain",  score:28460,combo:7,best:32900,time:88,found:4,strikes:1,hints:2,postcards:94,stamps:242,
     msg:"Chain holds — next kind in order"},
- 3:{scene:303,mode:"lantern",score:33780,combo:9,best:41250,time:52,found:5,strikes:0,hints:1,postcards:115,stamps:281,
-    lantern:{x:.42,y:.48},msg:"Move the lantern · click in the light"},
- 4:{scene:387,mode:"drift",  score:41410,combo:6,best:46800,time:73,found:4,strikes:1,hints:2,postcards:143,stamps:362,phase:2.3,
+ 3:{scene:278,mode:"mirror", score:36780,combo:8,best:41250,time:64,found:5,strikes:0,hints:2,postcards:103,stamps:266,
+    msg:"The echo is mirrored — spot what changed"},
+ 4:{scene:387,mode:"drift",  score:48410,combo:6,best:52800,time:73,found:4,strikes:1,hints:2,postcards:143,stamps:371,phase:2.3,
     msg:"Echoes drift — click where they are now"}};
 const q=new URLSearchParams(location.search);
 if(q.has("scene")){const p=PRESETS[q.get("scene")]||PRESETS[1];window.__frozen=true;buildScene(p.scene,p);}
@@ -1944,7 +2277,10 @@ else if(q.has("shot")){ // ?shot=sceneIdx,mode,found — curate any
     postcards:Math.min(POSTCARDS,Math.round(idx/TOTAL_SCENES*POSTCARDS)),
     stamps:idx,curtain:.5,curtainHalf:256,lantern:{x:.42,y:.48},phase:2.3,
     msg:"Spot what changed between the two echoes"});}
-else buildScene(8);
+else{ // resume the voyage at the first uncleared harbor
+  let start=8;for(let i=0;i<TOTAL_SCENES;i++)
+    if(!PROGRESS.cleared.includes(i)){start=i;break;}
+  buildScene(start);}
 render();
 if(q.has("silhouette")){
  const hashes=silhouetteHashes();
@@ -2029,14 +2365,31 @@ if(q.has("test")){
    for(let i=0;i<S.objs.length;i++)for(let j=i+1;j<S.objs.length;j++){
      const a=S.objs[i],b=S.objs[j];
      if(a.flying!==b.flying)continue;
-     const sep=Math.hypot((b.x-a.x)/(.055*(a.s+b.s)),
-                          (b.y-a.y)/(.075*(a.s+b.s)));
+     const sep=Math.hypot((b.x-a.x)/(.062*(a.s+b.s)),
+                          (b.y-a.y)/(.082*(a.s+b.s)));
      if(sep<minSep)minSep=sep;
    }
  }
  out.push("audit scenes="+TOTAL_SCENES+" bad="+auditBad+" dup="+dupBad+" heroDiff="+heroBad+
    " minSep="+minSep.toFixed(2)+" groundMinY="+groundMinY.toFixed(2)+
    " skyMaxY="+skyMaxY.toFixed(2));
+ // Labels: never more than five a panel, hero always labelled.
+ let maxLabels=0,heroLabelBad=0;
+ for(let sc=0;sc<TOTAL_SCENES;sc+=7){buildScene(sc);
+   maxLabels=Math.max(maxLabels,S.objs.filter(o=>o.label).length);
+   if(!S.objs.find(o=>o.hero)?.label)heroLabelBad++;}
+ out.push("labels max="+maxLabels+" heroUnlabelled="+heroLabelBad);
+ // Persistence: clearing a scene stamps once and the next scene
+ // inherits score, stamps and postcards instead of resetting.
+ buildScene(20,{mode:"classic",score:1000,combo:0,best:1000,time:90,
+   hints:3,postcards:5,stamps:12});
+ for(const d of[...S.diffs]){const o=S.objs[d.idx];
+   const[mx,my]=panelPos(o,RIGHT_X,false,true);clickAt(mx,my);}
+ const clearedScore=S.score,clearedStamps=S.stamps,clearedCards=S.postcards;
+ buildScene(21);
+ out.push("persist clearedScore="+clearedScore+" stamps="+clearedStamps+
+   " cards="+clearedCards+" nextScore="+S.score+" nextStamps="+S.stamps+
+   " nextCards="+S.postcards);
  // Every mode is playable: a real click on a real difference
  // centre registers a find in all 14 modes.
  let modesOk=0;
